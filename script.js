@@ -186,6 +186,9 @@ const translations = {
         specialDescription:
             "Веридби, годишнини, прослави и моменти кои сакате да ги најавите на поинаков начин.",
 
+        viewCollection:
+            "Разгледај колекција",
+
         customInvitationText:
             "Имате поинаква замисла? Секогаш можеме да создадеме нешто специјално само за вас.",
 
@@ -314,6 +317,9 @@ const translations = {
 
         collectionEditorialText:
             "Модерен изглед со editorial карактер.",
+
+        viewDemo:
+            "Погледни демо →",
 
         collectionsComing:
             "Нови eMPe колекции ќе се додаваат редовно.",
@@ -602,6 +608,9 @@ const translations = {
         specialDescription:
             "Engagements, anniversaries, celebrations and moments you want to announce in a different way.",
 
+        viewCollection:
+            "Explore collection",
+
         customInvitationText:
             "Have something different in mind? We can always create something special just for you.",
 
@@ -730,6 +739,9 @@ const translations = {
 
         collectionEditorialText:
             "A modern design with an editorial character.",
+
+        viewDemo:
+            "View demo →",
 
         collectionsComing:
             "New eMPe collections will be added regularly.",
@@ -1412,6 +1424,48 @@ document
             }
         );
     });
+
+
+/* ==========================================================
+   11. HERO DEMO INVITATION BUTTON
+========================================================== */
+
+const demoInvitationButton =
+    document.querySelector(
+        ".invite-demo-btn"
+    );
+
+
+if (demoInvitationButton) {
+
+    demoInvitationButton.addEventListener(
+        "click",
+        () => {
+
+            const currentLanguage =
+                getSavedLanguage();
+
+
+            if (
+                currentLanguage === "en"
+            ) {
+
+                alert(
+                    "The first eMPe invitation demo is coming soon."
+                );
+
+            } else {
+
+                alert(
+                    "Првата eMPe demo покана наскоро."
+                );
+
+            }
+        }
+    );
+}
+
+
 /* ==========================================================
    12. SECTION SCROLL REVEAL
 ========================================================== */
@@ -1543,6 +1597,50 @@ if (
     );
 
 }
+
+
+/* ==========================================================
+   14. COLLECTION DEMO BUTTONS
+========================================================== */
+
+const collectionDemoButtons =
+    document.querySelectorAll(
+        ".collection-demo-btn"
+    );
+
+
+collectionDemoButtons.forEach(
+    (button) => {
+
+        button.addEventListener(
+            "click",
+            () => {
+
+                const currentLanguage =
+                    getSavedLanguage();
+
+
+                if (
+                    currentLanguage === "en"
+                ) {
+
+                    alert(
+                        "This eMPe demo invitation is coming soon."
+                    );
+
+                } else {
+
+                    alert(
+                        "Оваа eMPe demo покана наскоро ќе биде достапна."
+                    );
+
+                }
+            }
+        );
+    }
+);
+
+
 /* ==========================================================
    15. FAQ ACCORDION
 ========================================================== */
