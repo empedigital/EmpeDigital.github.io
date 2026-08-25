@@ -1984,20 +1984,27 @@ main {
     }
 
 
-    /* HERO */
+    /* HERO — full first screen on mobile */
 
     .hero {
-        padding:
-            103px
-            0
-            58px;
+        min-height: 100svh;
+        height: 100svh;
+        box-sizing: border-box;
+        padding: 78px 0 24px;
+        display: flex;
+        align-items: center;
+        overflow: hidden;
     }
 
 
     .hero-container {
         width: 91%;
-
-        gap: 43px;
+        min-height: 0;
+        height: 100%;
+        gap: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
     }
 
 
@@ -2052,18 +2059,16 @@ main {
 
 
     .hero-note {
-        margin-top: 25px;
-
+        margin-top: 20px;
         font-size: 11px;
     }
 
 
-    /* VISUAL */
+    /* VISUAL — keep the first mobile screen clean;
+       the phone mockup is a desktop/tablet visual */
 
     .hero-visual {
-        min-height: 470px;
-
-        margin-top: 5px;
+        display: none;
     }
 
 
@@ -2177,6 +2182,33 @@ main {
 
         transform:
             scale(0.92);
+    }
+}
+
+
+@media (max-width: 380px) {
+
+    .hero {
+        padding-top: 74px;
+        padding-bottom: 18px;
+    }
+
+    .hero-title {
+        font-size: 43px;
+    }
+
+    .hero-description {
+        margin-top: 19px;
+        font-size: 12.5px;
+        line-height: 1.62;
+    }
+
+    .hero-actions {
+        margin-top: 22px;
+    }
+
+    .hero-note {
+        margin-top: 16px;
     }
 }
 
@@ -4801,3 +4833,142 @@ main {
     }
 
 }
+
+/* ==========================================================
+   60. LIVE POLISH — eMPe Studio
+   Small visual refinements only. Existing design preserved.
+========================================================== */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+}
+
+body {
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+.btn,
+.nav-link,
+.category-link,
+.collection-demo-btn,
+.package-bottom a,
+.contact-link,
+.lang-btn,
+.menu-toggle,
+.invite-demo-btn {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.btn-primary {
+    box-shadow: 0 12px 28px rgba(47, 16, 23, 0.12);
+}
+
+.btn-primary:hover {
+    box-shadow: 0 16px 34px rgba(47, 16, 23, 0.18);
+}
+
+.invitation-category-card,
+.collection-card,
+.package-card,
+.feature-card {
+    will-change: transform;
+}
+
+.invitation-category-card:hover,
+.collection-card:hover,
+.feature-card:hover {
+    transform: translateY(-6px);
+}
+
+.collection-demo-btn,
+.invite-demo-btn {
+    cursor: pointer;
+}
+
+.collection-demo-btn:focus-visible,
+.invite-demo-btn:focus-visible,
+.btn:focus-visible,
+.nav-link:focus-visible,
+.lang-btn:focus-visible,
+.faq-question:focus-visible,
+.contact-link:focus-visible {
+    outline: 2px solid var(--gold, #b58a4a);
+    outline-offset: 4px;
+}
+
+.site-toast {
+    position: fixed;
+    left: 50%;
+    bottom: 28px;
+    z-index: 9999;
+    max-width: min(92vw, 420px);
+    padding: 13px 18px;
+    border: 1px solid rgba(181, 138, 74, 0.32);
+    border-radius: 999px;
+    background: rgba(47, 16, 23, 0.96);
+    color: #fffaf4;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.18);
+    font-size: 12px;
+    letter-spacing: 0.02em;
+    text-align: center;
+    opacity: 0;
+    pointer-events: none;
+    transform: translate(-50%, 14px);
+    transition: opacity 0.28s ease, transform 0.28s ease;
+    backdrop-filter: blur(10px);
+}
+
+.site-toast.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+@media (max-width: 900px) {
+    html {
+        scroll-padding-top: 74px;
+    }
+
+    .invitation-category-card:hover,
+    .collection-card:hover,
+    .feature-card:hover {
+        transform: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .site-toast {
+        bottom: 18px;
+        border-radius: 16px;
+        padding: 12px 16px;
+        font-size: 11px;
+    }
+
+    .hero-actions .btn {
+        min-height: 48px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+
+/* FINAL PACKAGE POLISH — NO PUBLIC PRICING */
+.package-card ul { margin-top: 22px; }
+.package-bottom { margin-top: auto; }
+.package-bottom > span { font-size: 9px; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
+@media (max-width: 600px) { .package-card { padding: 28px 22px; } .package-card h3 { font-size: 27px; } .package-bottom { margin-top: 24px; } }

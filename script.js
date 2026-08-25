@@ -1436,33 +1436,33 @@ const demoInvitationButton =
     );
 
 
+function showSiteToast(message) {
+    let toast = document.querySelector(".site-toast");
+
+    if (!toast) {
+        toast = document.createElement("div");
+        toast.className = "site-toast";
+        document.body.appendChild(toast);
+    }
+
+    toast.textContent = message;
+    toast.classList.add("show");
+
+    window.clearTimeout(showSiteToast.timer);
+    showSiteToast.timer = window.setTimeout(() => {
+        toast.classList.remove("show");
+    }, 3200);
+}
+
 if (demoInvitationButton) {
+    demoInvitationButton.addEventListener("click", () => {
+        const currentLanguage = getSavedLanguage();
+        const message = currentLanguage === "en"
+            ? "The demo invitation will be available soon. ✦"
+            : "Demo поканата ќе биде достапна наскоро. ✦";
 
-    demoInvitationButton.addEventListener(
-        "click",
-        () => {
-
-            const currentLanguage =
-                getSavedLanguage();
-
-
-            if (
-                currentLanguage === "en"
-            ) {
-
-                alert(
-                    "The first eMPe invitation demo is coming soon."
-                );
-
-            } else {
-
-                alert(
-                    "Првата eMPe demo покана наскоро."
-                );
-
-            }
-        }
-    );
+        showSiteToast(message);
+    });
 }
 
 
@@ -1609,36 +1609,16 @@ const collectionDemoButtons =
     );
 
 
-collectionDemoButtons.forEach(
-    (button) => {
+collectionDemoButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+        const currentLanguage = getSavedLanguage();
+        const message = currentLanguage === "en"
+            ? "This collection demo will be available soon. ✦"
+            : "Demo од оваа колекција ќе биде достапно наскоро. ✦";
 
-        button.addEventListener(
-            "click",
-            () => {
-
-                const currentLanguage =
-                    getSavedLanguage();
-
-
-                if (
-                    currentLanguage === "en"
-                ) {
-
-                    alert(
-                        "This eMPe demo invitation is coming soon."
-                    );
-
-                } else {
-
-                    alert(
-                        "Оваа eMPe demo покана наскоро ќе биде достапна."
-                    );
-
-                }
-            }
-        );
-    }
-);
+        showSiteToast(message);
+    });
+});
 
 
 /* ==========================================================
