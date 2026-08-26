@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    >
+
+    <title>eMPe Digital — Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <header class="dashboard-header">
+
+        <div class="header-brand">
+
+            <img
+                src="assets/empe-logo.png"
+                alt="eMPe Digital"
+                class="dashboard-logo"
+            >
+
+            <div class="header-brand-text">
+
+                <div class="header-title">
+                    eMPe DIGITAL
+                </div>
+
+                <div class="header-subtitle">
+                    CLIENT PANEL
+                </div>
+
+            </div>
+
+        </div>
+
+        <button
+            id="logoutBtn"
+            class="logout-button"
+            type="button"
+        >
+            <span>Одјави се</span>
+            <span>↗</span>
+        </button>
+
+    </header>
+
+
+    <main class="dashboard-main">
+
+        <section class="welcome">
+
+            <div class="welcome-decoration">
+                ✦
+            </div>
+
+            <div class="welcome-content">
+
+                <span class="eyebrow">
+                    ВАШИОТ ПАНЕЛ
+                </span>
+
+                <h1 id="eventTitle">
+                    Добредојдовте
+                </h1>
+
+                <p>
+                    Овде можете да ги следите
+                    сите потврди од вашата дигитална покана.
+                </p>
+
+            </div>
+
+            <div
+                class="welcome-date"
+                id="eventDate"
+            >
+                eMPe Digital
+            </div>
+
+        </section>
+
+
+        <section class="stats-grid">
+
+            <article class="stat-card">
+
+                <div class="stat-icon">
+                    ♡
+                </div>
+
+                <div
+                    class="stat-number"
+                    id="totalGuests"
+                >
+                    0
+                </div>
+
+                <div class="stat-label">
+                    ВКУПНО ОДГОВОРИ
+                </div>
+
+            </article>
+
+
+            <article class="stat-card confirmed">
+
+                <div class="stat-icon">
+                    ✓
+                </div>
+
+                <div
+                    class="stat-number"
+                    id="confirmedGuests"
+                >
+                    0
+                </div>
+
+                <div class="stat-label">
+                    ПОТВРДЕНИ
+                </div>
+
+            </article>
+
+
+            <article class="stat-card declined">
+
+                <div class="stat-icon">
+                    ×
+                </div>
+
+                <div
+                    class="stat-number"
+                    id="declinedGuests"
+                >
+                    0
+                </div>
+
+                <div class="stat-label">
+                    НЕ ДОАЃААТ
+                </div>
+
+            </article>
+
+
+            <article class="stat-card people">
+
+                <div class="stat-icon">
+                    ♧
+                </div>
+
+                <div
+                    class="stat-number"
+                    id="totalPeople"
+                >
+                    0
+                </div>
+
+                <div class="stat-label">
+                    ВКУПНО ГОСТИ
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <section class="guests-section">
+
+            <div class="section-header">
+
+                <div>
+
+                    <span class="eyebrow">
+                        RSVP
+                    </span>
+
+                    <h2>
+                        Листа на гости
+                    </h2>
+
+                    <p>
+                        Одговорите пристигнати преку вашата покана.
+                    </p>
+
+                </div>
+
+                <div class="guest-count">
+                    <span id="visibleGuestCount">0</span>
+                    гости
+                </div>
+
+            </div>
+
+
+            <div class="toolbar">
+
+                <div class="search-box">
+
+                    <span>
+                        ⌕
+                    </span>
+
+                    <input
+                        id="searchGuests"
+                        type="search"
+                        placeholder="Пребарај гостин..."
+                        autocomplete="off"
+                    >
+
+                </div>
+
+
+                <select
+                    id="attendanceFilter"
+                    class="filter-select"
+                >
+
+                    <option value="all">
+                        Сите
+                    </option>
+
+                    <option value="yes">
+                        Потврдени
+                    </option>
+
+                    <option value="no">
+                        Не доаѓаат
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="table-wrap">
+
+                <table class="guests-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                ГОСТИН
+                            </th>
+
+                            <th>
+                                ПРИСУСТВО
+                            </th>
+
+                            <th>
+                                ГОСТИ
+                            </th>
+
+                            <th>
+                                ПОРАКА
+                            </th>
+
+                            <th>
+                                ДАТУМ
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="guestTableBody">
+                    </tbody>
+
+                </table>
+
+
+                <div
+                    id="emptyState"
+                    class="empty-state"
+                >
+
+                    <div class="empty-icon">
+                        ♡
+                    </div>
+
+                    <h3>
+                        Сè уште нема одговори
+                    </h3>
+
+                    <p>
+                        Кога вашите гости ќе ја пополнат
+                        RSVP формата, нивните одговори
+                        ќе се појават овде.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer class="dashboard-footer">
+
+            <img
+                src="assets/empe-logo.png"
+                alt="eMPe Digital"
+            >
+
+            <div>
+
+                <strong>
+                    eMPe DIGITAL
+                </strong>
+
+                <span>
+                    DIGITAL INVITATIONS
+                </span>
+
+            </div>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="./config.js"></script>
+
+<script src="./dashboard.js"></script>
+
+</body>
+</html>
