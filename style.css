@@ -1649,3 +1649,196 @@ button:focus-visible {
   transform: translateX(4px);
   color: #641326;
 }
+
+/* =========================================
+   FINAL BUTTON DESIGN
+   ========================================= */
+
+/* EMAIL / CONTACT BUTTON */
+.light-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  min-height: 54px;
+  padding: 0 25px;
+
+  border: 1px solid rgba(91, 14, 30, 0.16);
+  border-radius: 999px;
+
+  background: #ffffff;
+  color: #641326;
+
+  text-decoration: none;
+
+  box-shadow: 0 8px 24px rgba(91, 14, 30, 0.08);
+
+  transition:
+    transform .25s ease,
+    box-shadow .25s ease,
+    border-color .25s ease,
+    background .25s ease;
+}
+
+.light-btn i {
+  font-size: 13px;
+  color: #b68a45;
+  transition: transform .25s ease;
+}
+
+.light-btn:hover {
+  transform: translateY(-2px);
+
+  border-color: rgba(182, 138, 69, 0.55);
+
+  background: #fffdf9;
+
+  box-shadow: 0 12px 30px rgba(91, 14, 30, 0.13);
+}
+
+.light-btn:hover i {
+  transform: translate(3px, -2px);
+}
+
+
+/* =========================================
+   HERO BUTTON
+   ========================================= */
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+/* Main CTA */
+.hero-actions .btn.dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  min-height: 54px;
+  padding: 0 27px;
+
+  border: 1px solid #641326;
+  border-radius: 999px;
+
+  background: #641326;
+  color: #ffffff;
+
+  box-shadow: 0 10px 25px rgba(91, 14, 30, 0.16);
+
+  transition:
+    transform .25s ease,
+    box-shadow .25s ease,
+    background .25s ease,
+    border-color .25s ease;
+}
+
+.hero-actions .btn.dark i {
+  font-size: 11px;
+  color: #d2a65a;
+
+  transition: transform .3s ease;
+}
+
+.hero-actions .btn.dark:hover {
+  transform: translateY(-2px);
+
+  background: #74172d;
+  border-color: #74172d;
+
+  box-shadow: 0 14px 32px rgba(91, 14, 30, 0.22);
+}
+
+.hero-actions .btn.dark:hover i {
+  transform: translateY(3px);
+}
+
+
+/* =========================================
+   INSTAGRAM HERO LINK
+   ========================================= */
+
+.hero-actions .underlink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  min-height: 54px;
+  padding: 0 19px;
+
+  border: 1px solid rgba(91, 14, 30, 0.13);
+  border-radius: 999px;
+
+  background: rgba(255, 255, 255, 0.45);
+  color: #641326;
+
+  text-decoration: none;
+
+  transition:
+    transform .25s ease,
+    border-color .25s ease,
+    background .25s ease,
+    box-shadow .25s ease;
+}
+
+.hero-actions .underlink i {
+  color: #641326;
+  font-size: 14px;
+
+  transition:
+    transform .25s ease,
+    color .25s ease;
+}
+
+.hero-actions .underlink:hover {
+  transform: translateY(-2px);
+
+  border-color: rgba(182, 138, 69, 0.55);
+  background: #ffffff;
+
+  box-shadow: 0 9px 24px rgba(91, 14, 30, 0.08);
+}
+
+.hero-actions .underlink:hover i {
+  transform: scale(1.12);
+  color: #b68a45;
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 600px) {
+
+  .hero-actions {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .hero-actions .btn.dark,
+  .hero-actions .underlink {
+    width: 100%;
+    min-height: 58px;
+    box-sizing: border-box;
+  }
+
+  .hero-actions .underlink {
+    padding: 0 20px;
+  }
+
+  .light-btn {
+    width: 100%;
+    min-height: 62px;
+    box-sizing: border-box;
+  }
+}
