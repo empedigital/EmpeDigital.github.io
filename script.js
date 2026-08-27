@@ -201,3 +201,33 @@ document.querySelectorAll(".reveal").forEach((e) => observer.observe(e));
 
 document.getElementById("year").textContent = new Date().getFullYear();
 setLanguage(currentLanguage());
+
+/* =========================================
+   MOBILE MENU LANGUAGE SYNC
+   ========================================= */
+
+function updateMobileMenuLanguage(language) {
+  const mobileLinks = document.querySelectorAll(
+    ".mobile-menu nav a [data-mk][data-en]"
+  );
+
+  mobileLinks.forEach((element) => {
+    element.textContent = element.dataset[language];
+  });
+}
+
+/* Run whenever the language changes */
+document.querySelectorAll("[data-l]").forEach((button) => {
+  button.addEventListener("click", () => {
+    const language = button.dataset.l;
+
+    setTimeout(() => {
+      updateMobileMenuLanguage(language);
+    }, 0);
+  });
+});
+
+/* Initial language */
+updateMobileMenuLanguage(
+  document.documentElement.lang === "en" ? "en" : "mk"
+);
