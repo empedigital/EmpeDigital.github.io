@@ -1842,3 +1842,33 @@ button:focus-visible {
     box-sizing: border-box;
   }
 }
+
+@media (max-width: 600px) {
+
+  .mobile-menu nav a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .mobile-menu nav a i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 32px;
+    height: 32px;
+
+    color: #b68a45;
+    background: transparent;
+
+    font-size: 14px;
+    font-style: normal;
+
+    transition: transform .25s ease;
+  }
+
+  .mobile-menu nav a:hover i {
+    transform: translateX(4px);
+  }
+}
