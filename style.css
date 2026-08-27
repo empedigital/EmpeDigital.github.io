@@ -1117,22 +1117,6 @@ header {
   line-height: 1;
   letter-spacing: -0.035em;
 }
-.mobile-menu nav a::after {
-  content: "↗";
-  font:
-    300 18px/1 Georgia,
-    serif;
-  color: var(--gold);
-  opacity: 0.7;
-  transition:
-    transform 0.3s ease,
-    opacity 0.3s ease;
-}
-.mobile-menu nav a:hover::after,
-.mobile-menu nav a:focus-visible::after {
-  transform: translate(3px, -3px);
-  opacity: 1;
-}
 .mobile-instagram {
   border-top: 1px solid rgba(91, 14, 30, 0.14);
   padding-top: 16px;
@@ -1616,18 +1600,6 @@ button:focus-visible {
    HAMBURGER MENU — FONT AWESOME ARROWS
    ========================================= */
 
-.mobile-menu nav a::after {
-
-  font-size: 13px;
-  color: #b68a45;
-
-  opacity: .85;
-
-  transition:
-    transform .25s ease,
-    opacity .25s ease;
-}
-
 .mobile-menu nav a:hover::after {
   transform: translate(3px, -3px);
   opacity: 1;
@@ -1870,5 +1842,214 @@ button:focus-visible {
 
   .mobile-menu nav a:hover i {
     transform: translateX(4px);
+  }
+}
+
+/* =========================================================
+   FINAL MOBILE MENU
+   Font Awesome arrows only — no text/emoji arrows
+   ========================================================= */
+.mobile-menu nav a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mobile-menu nav a::after {
+  content: none !important;
+  display: none !important;
+}
+
+.mobile-menu nav a > i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 34px;
+  height: 34px;
+  margin-left: 20px;
+  padding: 0;
+  border: 0;
+  background: transparent !important;
+  color: var(--burgundy) !important;
+  font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900 !important;
+  font-size: 17px !important;
+  line-height: 1;
+  transition: transform .25s ease, color .25s ease;
+}
+
+.mobile-menu nav a:hover > i,
+.mobile-menu nav a:focus-visible > i {
+  transform: translateX(5px);
+  color: var(--gold) !important;
+}
+
+/* Keep the menu clean on phones */
+@media (max-width: 600px) {
+  .mobile-menu nav a {
+    min-height: 72px;
+  }
+
+  .mobile-menu nav a > i {
+    width: 32px;
+    height: 32px;
+    font-size: 16px !important;
+  }
+}
+
+/* =========================================================
+   FINAL BUTTONS
+   ========================================================= */
+.light-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 54px;
+  padding: 0 25px;
+  border: 1px solid rgba(91, 14, 30, .16);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--burgundy);
+  box-shadow: 0 8px 24px rgba(91, 14, 30, .08);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease, background .25s ease;
+}
+
+.light-btn i {
+  color: var(--gold);
+  font-size: 13px;
+  transition: transform .25s ease;
+}
+
+.light-btn:hover {
+  transform: translateY(-2px);
+  border-color: rgba(182, 138, 69, .55);
+  background: #fffdf9;
+  box-shadow: 0 12px 30px rgba(91, 14, 30, .13);
+}
+
+.light-btn:hover i {
+  transform: translate(3px, -2px);
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.hero-actions .btn.dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 54px;
+  padding: 0 27px;
+  border: 1px solid var(--burgundy);
+  border-radius: 999px;
+  background: var(--burgundy);
+  color: #fff;
+  box-shadow: 0 10px 25px rgba(91, 14, 30, .16);
+}
+
+.hero-actions .btn.dark i {
+  color: var(--gold-light);
+  transition: transform .3s ease;
+}
+
+.hero-actions .btn.dark:hover {
+  transform: translateY(-2px);
+  background: #74172d;
+  border-color: #74172d;
+  box-shadow: 0 14px 32px rgba(91, 14, 30, .22);
+}
+
+.hero-actions .btn.dark:hover i {
+  transform: translateY(3px);
+}
+
+.hero-actions .underlink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 54px;
+  padding: 0 19px;
+  border: 1px solid rgba(91, 14, 30, .13);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .45);
+  color: var(--burgundy);
+  transition: transform .25s ease, border-color .25s ease, background .25s ease, box-shadow .25s ease;
+}
+
+.hero-actions .underlink i {
+  color: var(--burgundy);
+  font-size: 14px;
+  transition: transform .25s ease, color .25s ease;
+}
+
+.hero-actions .underlink:hover {
+  transform: translateY(-2px);
+  border-color: rgba(182, 138, 69, .55);
+  background: #fff;
+  box-shadow: 0 9px 24px rgba(91, 14, 30, .08);
+}
+
+.hero-actions .underlink:hover i {
+  transform: scale(1.12);
+  color: var(--gold);
+}
+
+@media (max-width: 600px) {
+  .hero-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .hero-actions .btn.dark,
+  .hero-actions .underlink,
+  .light-btn {
+    width: 100%;
+    min-height: 58px;
+    box-sizing: border-box;
+  }
+}
+
+/* FINAL — small elegant hamburger arrows */
+
+@media (max-width: 600px) {
+
+  .mobile-menu nav a > i {
+    width: auto !important;
+    height: auto !important;
+
+    margin-left: 12px !important;
+    padding: 0 !important;
+
+    font-size: 12px !important;
+    line-height: 1 !important;
+
+    color: #641326 !important;
+
+    background: transparent !important;
+    border: none !important;
+
+    flex-shrink: 0;
+  }
+
+  .mobile-menu nav a:hover > i,
+  .mobile-menu nav a:focus-visible > i {
+    transform: translateX(3px);
+    color: #b68a45 !important;
+  }
+
+  /* Completely remove the old emoji/text arrow */
+  .mobile-menu nav a::after {
+    content: none !important;
+    display: none !important;
   }
 }
