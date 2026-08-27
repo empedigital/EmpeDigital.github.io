@@ -1,1218 +1,202 @@
 <!doctype html>
 <html lang="mk">
-  <head>
-    <meta charset="UTF-8" />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="eMPe Digital — digital products and experiences.">
+<title>eMPe Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://kit.fontawesome.com/bcf3dd9be0.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<div class="grain"></div>
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<header id="header">
+  <a class="logo" href="#top">
+    <img src="./assets/logo/empe-logo.png" alt="eMPe Digital" style="width:44px;height:44px;object-fit:cover;border-radius:50%;display:block;">
+    <span>eMPe <b>Digital</b></span>
+  </a>
 
-    <title>eMPe Studio | Digital Invitations</title>
+  <nav class="nav">
+    <a href="#about" data-i18n="nav.about">За нас</a>
+    <a href="#products" data-i18n="nav.products">Производи</a>
+    <a href="#process" data-i18n="nav.process">Како работиме</a>
+    <a href="#contact" data-i18n="nav.contact">Контакт</a>
+  </nav>
 
-    <meta
-      name="description"
-      content="eMPe Studio создава елегантни и персонализирани дигитални покани за вашите посебни моменти."
-    />
+  <div class="header-right">
+    <button id="lang" class="lang" type="button">
+      <span data-l="mk" class="active">MK</span><i></i><span data-l="en">EN</span>
+    </button>
+    <button id="menuBtn" class="menu-btn" type="button" aria-expanded="false" aria-label="Отвори мени">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css" />
-  </head>
+<div id="mobileMenu" class="mobile-menu">
+  <nav>
+    <a href="#about" data-i18n="nav.about">За нас</a>
+    <a href="#products" data-i18n="nav.products">Производи</a>
+    <a href="#process" data-i18n="nav.process">Како работиме</a>
+    <a href="#contact" data-i18n="nav.contact">Контакт</a>
+  </nav>
+  <a class="mobile-instagram" href="https://instagram.com/empe.digital" target="_blank" rel="noopener">
+    @empe.digital <i class="fa-brands fa-instagram"></i>
+  </a>
+</div>
 
-  <body>
-    <!-- ==================================================
-         HEADER
-    =================================================== -->
+<main id="top">
+<section class="hero">
+  <div class="hero-lines"></div>
+  <div class="hero-copy reveal">
+    <div class="eyebrow"><span></span><b data-i18n="hero.eyebrow">DIGITAL PRODUCTS & EXPERIENCES</b></div>
+    <h1><span data-i18n="hero.one">Дигитално.</span><em data-i18n="hero.two">Лично.</em><span data-i18n="hero.three">Твое.</span></h1>
+    <p data-i18n="hero.text">Креираме уникатни дигитални производи кои изгледаат убаво, функционираат едноставно и имаат вистинска намена.</p>
+    <div class="hero-actions">
+      <a class="btn dark" href="#products"><span data-i18n="hero.cta">Откриј што создаваме</span><i class="fa-solid fa-arrow-down"></i></a>
+      <a class="underlink" href="https://instagram.com/empe.digital" target="_blank" rel="noopener"><span data-i18n="hero.ig">Следи нè на Instagram</span><i class="fa-brands fa-instagram"></i></a>
+    </div>
+  </div>
 
-    <header class="site-header" id="header">
-      <div class="nav-container">
-        <!-- BRAND -->
-
-        <a href="#home" class="brand" aria-label="eMPe Studio">
-          <img
-            src="assets/logo/empe-logo.png"
-            alt="eMPe Studio logo"
-            class="brand-logo"
-          />
-
-          <div class="brand-text">
-            <span class="brand-name"> eMPe Studio </span>
-
-            <span class="brand-tagline"> digital experience </span>
-          </div>
-        </a>
-
-        <!-- DESKTOP NAVIGATION -->
-
-        <nav class="desktop-nav" aria-label="Главна навигација">
-          <a href="#home" class="nav-link active" data-i18n="navHome">
-            Почетна
-          </a>
-
-          <a href="#about" class="nav-link" data-i18n="navAbout"> За нас </a>
-
-          <a href="#invitations" class="nav-link" data-i18n="navInvitations">
-            Покани
-          </a>
-
-          <a href="#how-it-works" class="nav-link" data-i18n="navHow">
-            Како функционира
-          </a>
-
-          <a href="#packages" class="nav-link" data-i18n="navPackages">
-            Пакети
-          </a>
-
-          <a href="#faq" class="nav-link" data-i18n="navFaq"> ЧПП </a>
-
-          <a href="#contact" class="nav-link" data-i18n="navContact">
-            Контакт
-          </a>
-        </nav>
-
-        <!-- DESKTOP LANGUAGE SWITCHER -->
-
-        <div class="language-switcher desktop-language">
-          <button class="lang-btn active" data-lang="mk" aria-pressed="true">
-            MK
-          </button>
-
-          <span class="language-divider"> / </span>
-
-          <button class="lang-btn" data-lang="en" aria-pressed="false">
-            EN
-          </button>
-        </div>
-
-        <!-- MOBILE HAMBURGER -->
-
-        <button
-          class="menu-toggle"
-          id="menuToggle"
-          aria-label="Отвори мени"
-          aria-expanded="false"
-        >
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
+  <div class="hero-art reveal delay">
+    <div class="art-back"></div>
+    <div class="art-main">
+      <div class="art-top"><span>eMPe</span><span>01 / ∞</span></div>
+      <div class="art-center">
+        <div class="art-icon"><i class="fa-solid fa-sparkles"></i></div>
+        <strong>digital</strong>
+        <small>made personal</small>
       </div>
+      <div class="art-bottom"><span>IDEA</span><span>EXPERIENCE</span></div>
+    </div>
+    <div class="tag tag-a"><i class="fa-solid fa-wand-magic-sparkles"></i><span data-i18n="hero.unique">уникатно</span></div>
+    <div class="tag tag-b"><i class="fa-solid fa-qrcode"></i><span data-i18n="hero.smart">паметно</span></div>
+  </div>
+  <div class="scroll">SCROLL <i class="fa-solid fa-arrow-down"></i></div>
+</section>
 
-      <!-- ==================================================
-             MOBILE MENU
-        =================================================== -->
+<section id="about" class="section about">
+  <div class="num">01</div>
+  <div class="two-col">
+    <div class="reveal">
+      <div class="eyebrow dark"><span></span><b data-i18n="about.eyebrow">THE IDEA</b></div>
+      <h2 data-i18n="about.title">Не правиме само веб-страници. Создаваме дигитални искуства.</h2>
+    </div>
+    <div class="copy reveal delay">
+      <p class="lead" data-i18n="about.lead">eMPe Digital е простор за идеи кои сакаат да станат нешто повеќе.</p>
+      <p data-i18n="about.text">Почнуваме со дигитални покани, но визијата е поширока — практични и креативни дигитални производи кои решаваат конкретен проблем или прават некој момент посебен.</p>
+      <div class="signature">eMPe <small>made for the digital world</small></div>
+    </div>
+  </div>
+</section>
 
-      <div class="mobile-menu" id="mobileMenu">
-        <nav class="mobile-nav">
-          <a href="#home" data-i18n="navHome"> Почетна </a>
+<section id="products" class="section products">
+  <div class="num">02</div>
+  <div class="center-head reveal">
+    <div class="eyebrow dark center"><span></span><b data-i18n="products.eyebrow">WHAT WE CREATE</b><span></span></div>
+    <h2 data-i18n="products.title">Една идеја денес.<br><em>Многу можности утре.</em></h2>
+    <p data-i18n="products.subtitle">Производите ќе се менуваат, но принципот останува ист: едноставно, убаво и корисно.</p>
+  </div>
 
-          <a href="#about" data-i18n="navAbout"> За нас </a>
-
-          <a href="#invitations" data-i18n="navInvitations"> Покани </a>
-
-          <a href="#how-it-works" data-i18n="navHow"> Како функционира </a>
-
-          <a href="#packages" data-i18n="navPackages"> Пакети </a>
-
-          <a href="#faq" data-i18n="navFaq"> ЧПП </a>
-
-          <a href="#contact" data-i18n="navContact"> Контакт </a>
-        </nav>
-
-        <!-- MOBILE LANGUAGE -->
-
-        <div class="mobile-language-area">
-          <span class="mobile-language-label" data-i18n="languageLabel">
-            Јазик
-          </span>
-
-          <div class="language-switcher">
-            <button class="lang-btn active" data-lang="mk" aria-pressed="true">
-              MK
-            </button>
-
-            <span class="language-divider"> / </span>
-
-            <button class="lang-btn" data-lang="en" aria-pressed="false">
-              EN
-            </button>
-          </div>
-        </div>
-
-        <div class="mobile-menu-bottom">
-          <span> eMPe Studio </span>
-
-          <small> digital experience ✦ </small>
-        </div>
+  <div class="product-grid">
+    <article class="product featured reveal">
+      <div class="product-no">01</div>
+      <div class="product-icon"><i class="fa-regular fa-envelope"></i></div>
+      <div class="product-body">
+        <small data-i18n="products.now">AVAILABLE NOW</small>
+        <h3 data-i18n="products.inv.title">Digital Invitations</h3>
+        <p data-i18n="products.inv.text">Персонализирани дигитални покани за свадби, родендени, прослави и други посебни моменти.</p>
+        <ul>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="products.inv.a">уникатен дизајн</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="products.inv.b">мобилно оптимизирано</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="products.inv.c">интерактивни можности</span></li>
+        </ul>
       </div>
-    </header>
-
-    <main>
-      <!-- ==================================================
-             01. HERO
-        =================================================== -->
-
-      <section class="hero" id="home">
-        <!-- DECORATIVE BACKGROUND -->
-
-        <div class="hero-glow hero-glow-one"></div>
-
-        <div class="hero-glow hero-glow-two"></div>
-
-        <div class="hero-decoration decoration-left">✦</div>
-
-        <div class="hero-container">
-          <!-- ==================================================
-                     HERO TEXT
-                =================================================== -->
-
-          <div class="hero-copy">
-            <div class="hero-eyebrow reveal">
-              <span></span>
-
-              <p data-i18n="heroEyebrow">Покани кои остануваат во спомен</p>
-            </div>
-
-            <h1 class="hero-title reveal reveal-delay-1">
-              <span data-i18n="heroTitleFirst"> Дигитални </span>
-
-              <em data-i18n="heroTitleAccent"> покани </em>
-
-              <span data-i18n="heroTitleLast"> со стил. </span>
-            </h1>
-
-            <p
-              class="hero-description reveal reveal-delay-2"
-              data-i18n="heroDescription"
-            >
-              Создаваме персонализирани дигитални покани за вашите најубави
-              моменти — со внимание, елеганција и чувство за секој детал.
-            </p>
-
-            <!-- HERO BUTTONS -->
-
-            <div class="hero-actions reveal reveal-delay-3">
-              <a href="#invitations" class="btn btn-primary">
-                <span data-i18n="heroViewInvitations"> Разгледај покани </span>
-
-                <span class="btn-arrow"> → </span>
-              </a>
-
-              <a
-                href="#contact"
-                class="btn btn-outline"
-                data-i18n="heroRequestOffer"
-              >
-                Побарај понуда
-              </a>
-            </div>
-
-            <!-- HERO SMALL NOTE -->
-
-            <div class="hero-note reveal reveal-delay-4">
-              <span class="hero-note-star"> ✦ </span>
-
-              <p data-i18n="heroNote">
-                Персонализирано. Дигитално. Создадено за вас.
-              </p>
-            </div>
-          </div>
-
-          <!-- ==================================================
-                     HERO VISUAL
-                =================================================== -->
-
-          <div class="hero-visual reveal reveal-delay-2">
-            <!-- BACK INVITATION CARD -->
-
-            <div class="invitation-card-back">
-              <div class="invitation-monogram">eMP</div>
-
-              <div class="botanical botanical-one">❧</div>
-
-              <div class="botanical botanical-two">❧</div>
-            </div>
-
-            <!-- PHONE -->
-
-            <div class="phone-wrapper">
-              <div class="phone">
-                <div class="phone-top">
-                  <div class="dynamic-island"></div>
-                </div>
-
-                <div class="phone-screen">
-                  <div class="phone-logo">eMP</div>
-
-                  <p class="invite-small" data-i18n="inviteYou">
-                    ВЕ ПОКАНУВАМЕ
-                  </p>
-
-                  <!-- DEMO NAMES -->
-
-                  <h2>
-                    Ана
-
-                    <span> & </span>
-
-                    Лука
-                  </h2>
-
-                  <div class="invite-divider">
-                    <span></span>
-
-                    ✦
-
-                    <span></span>
-                  </div>
-
-                  <p class="invite-date">25 · 06 · 2026</p>
-
-                  <p class="invite-place" data-i18n="inviteLocation">Скопје</p>
-
-                  <button
-                    type="button"
-                    class="invite-demo-btn"
-                    data-i18n="openInvitation"
-                  >
-                    Отвори покана
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <!-- FLOATING CARD 1 -->
-
-            <div class="floating-card floating-card-one">
-              <span class="floating-icon"> ♡ </span>
-
-              <div>
-                <strong data-i18n="floatingPersonalized">
-                  Персонализирано
-                </strong>
-
-                <small data-i18n="floatingPersonalizedSmall">
-                  само за вашиот момент
-                </small>
-              </div>
-            </div>
-
-            <!-- FLOATING CARD 2 -->
-
-            <div class="floating-card floating-card-two">
-              <span class="floating-icon"> ✦ </span>
-
-              <div>
-                <strong> Digital experience </strong>
-
-                <small data-i18n="floatingDigitalSmall">
-                  лесно за споделување
-                </small>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- SCROLL INDICATOR -->
-
-        <a href="#about" class="scroll-indicator">
-          <span> SCROLL </span>
-
-          <div class="scroll-line"></div>
-        </a>
-      </section>
-
-      <!-- ==================================================
-     02. ABOUT
-=================================================== -->
-
-      <section id="about" class="about-section section">
-        <div class="about-container">
-          <!-- LEFT SIDE -->
-
-          <div class="about-visual section-reveal">
-            <div class="about-card about-card-main">
-              <span class="about-card-small"> eMPe Studio </span>
-
-              <div class="about-monogram">eMP</div>
-
-              <span class="about-card-tagline"> digital experience </span>
-            </div>
-
-            <div class="about-card about-card-back">✦</div>
-
-            <div class="about-floating-note">
-              <span>♡</span>
-
-              <p data-i18n="aboutFloating">Создадено со чувство за детали.</p>
-            </div>
-          </div>
-
-          <!-- RIGHT SIDE -->
-
-          <div class="about-content section-reveal">
-            <div class="section-eyebrow">
-              <span></span>
-
-              <p data-i18n="aboutEyebrow">За eMPe Studio</p>
-            </div>
-
-            <h2 class="section-title">
-              <span data-i18n="aboutTitleFirst"> Повеќе од </span>
-
-              <em data-i18n="aboutTitleAccent"> покана. </em>
-            </h2>
-
-            <p class="about-lead" data-i18n="aboutLead">
-              Веруваме дека секој посебен момент заслужува да започне на посебен
-              начин.
-            </p>
-
-            <p class="about-description" data-i18n="aboutDescription">
-              eMPe Studio создава персонализирани дигитални покани кои ги
-              спојуваат елеганцијата, деталите и современото дигитално искуство.
-            </p>
-
-            <p class="about-description" data-i18n="aboutDescriptionTwo">
-              Секоја покана е создадена за да ја пренесе атмосферата на вашиот
-              настан и лесно да стигне до луѓето со кои сакате да го споделите.
-            </p>
-
-            <div class="about-values">
-              <div class="about-value">
-                <span class="about-value-number"> 01 </span>
-
-                <div>
-                  <h3 data-i18n="aboutValueOneTitle">Лично</h3>
-
-                  <p data-i18n="aboutValueOneText">
-                    Дизајн создаден според вашиот момент.
-                  </p>
-                </div>
-              </div>
-
-              <div class="about-value">
-                <span class="about-value-number"> 02 </span>
-
-                <div>
-                  <h3 data-i18n="aboutValueTwoTitle">Елегантно</h3>
-
-                  <p data-i18n="aboutValueTwoText">
-                    Внимание до секој визуелен детал.
-                  </p>
-                </div>
-              </div>
-
-              <div class="about-value">
-                <span class="about-value-number"> 03 </span>
-
-                <div>
-                  <h3 data-i18n="aboutValueThreeTitle">Дигитално</h3>
-
-                  <p data-i18n="aboutValueThreeText">
-                    Современо и едноставно за споделување.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ==================================================
-     03. INVITATIONS
-=================================================== -->
-
-      <section id="invitations" class="invitations-section section">
-        <div class="invitations-container">
-          <!-- SECTION HEADER -->
-
-          <div class="invitations-heading section-reveal">
-            <div class="section-eyebrow centered">
-              <span></span>
-
-              <p data-i18n="invitationsEyebrow">Нашите покани</p>
-
-              <span></span>
-            </div>
-
-            <h2 class="section-title centered-title">
-              <span data-i18n="invitationsTitleFirst"> Дизајн за секој </span>
-
-              <em data-i18n="invitationsTitleAccent"> посебен момент. </em>
-            </h2>
-
-            <p class="section-description" data-i18n="invitationsDescription">
-              Одберете го стилот што најдобро ја раскажува вашата приказна.
-              Секој дизајн може да биде персонализиран според вашиот настан.
-            </p>
-          </div>
-
-          <!-- CARDS -->
-
-          <div class="invitation-grid">
-            <!-- WEDDING -->
-
-            <article class="invitation-category-card section-reveal">
-              <div class="category-number">01</div>
-
-              <div class="category-icon">♡</div>
-
-              <h3 data-i18n="weddingTitle">Свадбени покани</h3>
-
-              <p data-i18n="weddingDescription">
-                Елегантни дигитални покани создадени за денот кој сакате да го
-                паметите засекогаш.
-              </p>
-
-              <a href="#collections" class="category-link">
-                <span data-i18n="viewCollection"> Разгледај колекција </span>
-
-                <span> → </span>
-              </a>
-            </article>
-
-            <!-- BIRTHDAY -->
-
-            <article class="invitation-category-card section-reveal">
-              <div class="category-number">02</div>
-
-              <div class="category-icon">✦</div>
-
-              <h3 data-i18n="birthdayTitle">Роденденски покани</h3>
-
-              <p data-i18n="birthdayDescription">
-                Модерни и персонализирани покани за прослави кои заслужуваат
-                посебен почеток.
-              </p>
-
-              <a href="#collections" class="category-link">
-                <span data-i18n="viewCollection"> Разгледај колекција </span>
-
-                <span> → </span>
-              </a>
-            </article>
-
-            <!-- CHRISTENING -->
-
-            <article class="invitation-category-card section-reveal">
-              <div class="category-number">03</div>
-
-              <div class="category-icon">❧</div>
-
-              <h3 data-i18n="christeningTitle">Крштевање</h3>
-
-              <p data-i18n="christeningDescription">
-                Нежни и внимателно дизајнирани покани за еден од најубавите
-                семејни моменти.
-              </p>
-
-              <a href="#collections" class="category-link">
-                <span data-i18n="viewCollection"> Разгледај колекција </span>
-
-                <span> → </span>
-              </a>
-            </article>
-
-            <!-- SPECIAL EVENTS -->
-
-            <article class="invitation-category-card section-reveal">
-              <div class="category-number">04</div>
-
-              <div class="category-icon">✧</div>
-
-              <h3 data-i18n="specialTitle">Посебни настани</h3>
-
-              <p data-i18n="specialDescription">
-                Веридби, годишнини, прослави и моменти кои сакате да ги најавите
-                на поинаков начин.
-              </p>
-
-              <a href="#collections" class="category-link">
-                <span data-i18n="viewCollection"> Разгледај колекција </span>
-
-                <span> → </span>
-              </a>
-            </article>
-          </div>
-
-          <!-- BOTTOM NOTE -->
-
-          <div class="invitations-bottom section-reveal">
-            <span> ✦ </span>
-
-            <p data-i18n="customInvitationText">
-              Имате поинаква замисла? Секогаш можеме да создадеме нешто
-              специјално само за вас.
-            </p>
-
-            <a href="#contact">
-              <span data-i18n="contactUs"> Контактирај нè </span>
-
-              →
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- ==================================================
-     04. HOW IT WORKS
-=================================================== -->
-
-      <section id="how-it-works" class="process-section section">
-        <div class="process-container">
-          <!-- SECTION HEADING -->
-
-          <div class="process-heading section-reveal">
-            <div class="section-eyebrow centered">
-              <span></span>
-
-              <p data-i18n="processEyebrow">Како функционира</p>
-
-              <span></span>
-            </div>
-
-            <h2 class="section-title centered-title">
-              <span data-i18n="processTitleFirst"> Од идеја до </span>
-
-              <em data-i18n="processTitleAccent"> ваша покана. </em>
-            </h2>
-
-            <p class="section-description" data-i18n="processDescription">
-              Процесот е едноставен. Вие го избирате стилот, а ние се грижиме за
-              деталите.
-            </p>
-          </div>
-
-          <!-- PROCESS TIMELINE -->
-
-          <div class="process-timeline">
-            <!-- DESKTOP PROGRESS LINE -->
-
-            <div class="process-line">
-              <div class="process-line-progress" id="processLineProgress"></div>
-            </div>
-
-            <!-- STEP 01 -->
-
-            <article class="process-step section-reveal">
-              <div class="process-circle">
-                <span>01</span>
-              </div>
-
-              <div class="process-step-content">
-                <span class="process-small"> eMPe </span>
-
-                <h3 data-i18n="processStepOneTitle">Одберете дизајн</h3>
-
-                <p data-i18n="processStepOneText">
-                  Разгледајте ги достапните колекции и одберете го стилот кој
-                  најдобро одговара на вашиот настан.
-                </p>
-              </div>
-            </article>
-
-            <!-- STEP 02 -->
-
-            <article class="process-step section-reveal">
-              <div class="process-circle">
-                <span>02</span>
-              </div>
-
-              <div class="process-step-content">
-                <span class="process-small"> details </span>
-
-                <h3 data-i18n="processStepTwoTitle">Испратете ги деталите</h3>
-
-                <p data-i18n="processStepTwoText">
-                  Ни ги испраќате имињата, датумот, локацијата, текстот и
-                  останатите информации за вашиот настан.
-                </p>
-              </div>
-            </article>
-
-            <!-- STEP 03 -->
-
-            <article class="process-step section-reveal">
-              <div class="process-circle">
-                <span>03</span>
-              </div>
-
-              <div class="process-step-content">
-                <span class="process-small"> personal </span>
-
-                <h3 data-i18n="processStepThreeTitle">
-                  Ние ја персонализираме
-                </h3>
-
-                <p data-i18n="processStepThreeText">
-                  Поканата ја прилагодуваме со вашите информации, фотографии и
-                  избраната визуелна насока.
-                </p>
-              </div>
-            </article>
-
-            <!-- STEP 04 -->
-
-            <article class="process-step section-reveal">
-              <div class="process-circle">
-                <span>04</span>
-              </div>
-
-              <div class="process-step-content">
-                <span class="process-small"> ready </span>
-
-                <h3 data-i18n="processStepFourTitle">Споделете ја поканата</h3>
-
-                <p data-i18n="processStepFourText">
-                  Ја добивате вашата готова дигитална покана преку уникатен линк
-                  кој можете лесно да го споделите со гостите.
-                </p>
-              </div>
-            </article>
-          </div>
-
-          <!-- CTA -->
-
-          <div class="process-cta section-reveal">
-            <div class="process-cta-icon">✦</div>
-
-            <div class="process-cta-text">
-              <span data-i18n="processCtaSmall"> Подготвени сте? </span>
-
-              <h3 data-i18n="processCtaTitle">
-                Вашата приказна може да започне тука.
-              </h3>
-            </div>
-
-            <a href="#contact" class="btn btn-primary">
-              <span data-i18n="processCtaButton"> Побарај понуда </span>
-
-              <span class="btn-arrow"> → </span>
-            </a>
-          </div>
-        </div>
-      </section>
-      <!-- ==================================================
-     05. FEATURES
-=================================================== -->
-
-      <section id="features" class="features-section section">
-        <div class="features-container">
-          <div class="features-heading section-reveal">
-            <div class="section-eyebrow">
-              <span></span>
-
-              <p data-i18n="featuresEyebrow">Повеќе од покана</p>
-            </div>
-
-            <h2 class="section-title">
-              <span data-i18n="featuresTitleFirst"> Вашиот настан. </span>
-
-              <em data-i18n="featuresTitleAccent"> На едно место. </em>
-            </h2>
-
-            <p class="features-intro" data-i18n="featuresDescription">
-              Дигиталната покана може да содржи сè што им е потребно на вашите
-              гости — елегантно, едноставно и лесно достапно.
-            </p>
-          </div>
-
-          <div class="features-grid">
-            <article class="feature-card feature-large section-reveal">
-              <span class="feature-number"> 01 </span>
-
-              <div class="feature-icon">✓</div>
-
-              <h3 data-i18n="featureRsvpTitle">RSVP потврда</h3>
-
-              <p data-i18n="featureRsvpText">
-                Гостите можат директно преку поканата да потврдат дали ќе
-                присуствуваат.
-              </p>
-
-              <span class="feature-coming"> eMPe feature </span>
-            </article>
-
-            <article class="feature-card section-reveal">
-              <span class="feature-number"> 02 </span>
-
-              <div class="feature-icon">⌁</div>
-
-              <h3 data-i18n="featureMapTitle">Локација</h3>
-
-              <p data-i18n="featureMapText">
-                Директен пристап до локацијата на настанот преку Google Maps.
-              </p>
-            </article>
-
-            <article class="feature-card section-reveal">
-              <span class="feature-number"> 03 </span>
-
-              <div class="feature-icon">⏳</div>
-
-              <h3 data-i18n="featureCountdownTitle">Countdown</h3>
-
-              <p data-i18n="featureCountdownText">
-                Одбројување до вашиот посебен ден.
-              </p>
-            </article>
-
-            <article class="feature-card section-reveal">
-              <span class="feature-number"> 04 </span>
-
-              <div class="feature-icon">◇</div>
-
-              <h3 data-i18n="featureGalleryTitle">Галерија</h3>
-
-              <p data-i18n="featureGalleryText">
-                Вашите омилени фотографии како дел од дигиталната приказна.
-              </p>
-            </article>
-
-            <article class="feature-card section-reveal">
-              <span class="feature-number"> 05 </span>
-
-              <div class="feature-icon">Aa</div>
-
-              <h3 data-i18n="featureLanguagesTitle">Повеќе јазици</h3>
-
-              <p data-i18n="featureLanguagesText">
-                Можност поканата да биде достапна на повеќе јазици.
-              </p>
-            </article>
-
-            <article class="feature-card section-reveal">
-              <span class="feature-number"> 06 </span>
-
-              <div class="feature-icon">✦</div>
-
-              <h3 data-i18n="featureDetailsTitle">Дополнителни детали</h3>
-
-              <p data-i18n="featureDetailsText">
-                Dress code, агенда, важни информации, контакти и други детали.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-      <!-- ==================================================
-     06. COLLECTIONS
-=================================================== -->
-
-      <section id="collections" class="collections-section section">
-        <div class="collections-container">
-          <div class="collections-heading section-reveal">
-            <div class="section-eyebrow centered">
-              <span></span>
-
-              <p data-i18n="collectionsEyebrow">Колекции</p>
-
-              <span></span>
-            </div>
-
-            <h2 class="section-title centered-title">
-              <span data-i18n="collectionsTitleFirst"> Пронајдете го </span>
-
-              <em data-i18n="collectionsTitleAccent"> вашиот стил. </em>
-            </h2>
-
-            <p class="section-description" data-i18n="collectionsDescription">
-              Неколку различни визуелни насоки, создадени за различни приказни.
-            </p>
-          </div>
-
-          <div class="collections-grid">
-            <article class="collection-card section-reveal">
-              <div class="collection-preview collection-preview-one">
-                <span> A & L </span>
-
-                <small> THE IVORY </small>
-              </div>
-
-              <div class="collection-info">
-                <span>01</span>
-
-                <h3>The Ivory</h3>
-
-                <p data-i18n="collectionIvoryText">
-                  Минималистички и безвременски стил.
-                </p>
-
-                <button
-                  type="button"
-                  class="collection-demo-btn"
-                  data-i18n="viewDemo"
-                >
-                  Погледни демо →
-                </button>
-              </div>
-            </article>
-
-            <article class="collection-card section-reveal">
-              <div class="collection-preview collection-preview-two">
-                <span> E & N </span>
-
-                <small> AMORE </small>
-              </div>
-
-              <div class="collection-info">
-                <span>02</span>
-
-                <h3>Amore</h3>
-
-                <p data-i18n="collectionAmoreText">
-                  Романтична и нежна визуелна приказна.
-                </p>
-
-                <button
-                  type="button"
-                  class="collection-demo-btn"
-                  data-i18n="viewDemo"
-                >
-                  Погледни демо →
-                </button>
-              </div>
-            </article>
-
-            <article class="collection-card section-reveal">
-              <div class="collection-preview collection-preview-three">
-                <span> S & D </span>
-
-                <small> EDITORIAL </small>
-              </div>
-
-              <div class="collection-info">
-                <span>03</span>
-
-                <h3>Editorial</h3>
-
-                <p data-i18n="collectionEditorialText">
-                  Модерен изглед со editorial карактер.
-                </p>
-
-                <button
-                  type="button"
-                  class="collection-demo-btn"
-                  data-i18n="viewDemo"
-                >
-                  Погледни демо →
-                </button>
-              </div>
-            </article>
-          </div>
-
-          <div class="collections-note section-reveal">
-            <p data-i18n="collectionsComing">
-              Нови eMPe колекции ќе се додаваат редовно.
-            </p>
-
-            <span>✦</span>
-          </div>
-        </div>
-      </section>
-
-      <!-- ==================================================
-     07. PACKAGES
-=================================================== -->
-
-      <section id="packages" class="packages-section section">
-        <div class="packages-container">
-          <div class="packages-heading section-reveal">
-            <div class="section-eyebrow centered">
-              <span></span>
-
-              <p data-i18n="packagesEyebrow">eMPe пакети</p>
-
-              <span></span>
-            </div>
-
-            <h2 class="section-title centered-title">
-              <span data-i18n="packagesTitleFirst"> Изберете го </span>
-
-              <em data-i18n="packagesTitleAccent"> вашето искуство. </em>
-            </h2>
-          </div>
-
-          <div class="packages-grid">
-            <article class="package-card section-reveal">
-              <span class="package-number"> 01 </span>
-
-              <h3>Essential</h3>
-
-              <p class="package-subtitle" data-i18n="essentialSubtitle">
-                Едноставно и елегантно.
-              </p>
-
-              <ul>
-                <li data-i18n="essentialOne">Персонализиран дизајн</li>
-
-                <li data-i18n="essentialTwo">Детали за настанот</li>
-
-                <li data-i18n="essentialThree">Локација</li>
-
-                <li data-i18n="essentialFour">Уникатен линк</li>
-              </ul>
-
-              <div class="package-bottom">
-                <span data-i18n="priceOnRequest"> Цена по понуда </span>
-
-                <a href="#contact">
-                  <span data-i18n="choosePackage"> Избери пакет </span>
-                  →
-                </a>
-              </div>
-            </article>
-
-            <article class="package-card package-featured section-reveal">
-              <span class="package-popular" data-i18n="mostPopular">
-                Најпопуларно
-              </span>
-
-              <span class="package-number"> 02 </span>
-
-              <h3>Premium</h3>
-
-              <p class="package-subtitle" data-i18n="premiumSubtitle">
-                Целосно дигитално искуство.
-              </p>
-
-              <ul>
-                <li data-i18n="premiumOne">Сè од Essential</li>
-
-                <li data-i18n="premiumTwo">Countdown</li>
-
-                <li data-i18n="premiumThree">Галерија</li>
-
-                <li data-i18n="premiumFour">Дополнителни секции</li>
-
-                <li data-i18n="premiumFive">Повеќе јазици</li>
-              </ul>
-
-              <div class="package-bottom">
-                <span data-i18n="priceOnRequest"> Цена по понуда </span>
-
-                <a href="#contact">
-                  <span data-i18n="choosePackage"> Избери пакет </span>
-                  →
-                </a>
-              </div>
-            </article>
-
-            <article class="package-card section-reveal">
-              <span class="package-number"> 03 </span>
-
-              <h3>Signature</h3>
-
-              <p class="package-subtitle" data-i18n="signatureSubtitle">
-                Создадено целосно за вас.
-              </p>
-
-              <ul>
-                <li data-i18n="signatureOne">Сè од Premium</li>
-
-                <li data-i18n="signatureTwo">Custom визуелен концепт</li>
-
-                <li data-i18n="signatureThree">RSVP систем</li>
-
-                <li data-i18n="signatureFour">Дополнителни функционалности</li>
-
-                <li data-i18n="signatureFive">Приоритетна персонализација</li>
-              </ul>
-
-              <div class="package-bottom">
-                <span data-i18n="priceOnRequest"> Цена по понуда </span>
-
-                <a href="#contact">
-                  <span data-i18n="choosePackage"> Избери пакет </span>
-                  →
-                </a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ==================================================
-     08. FAQ
-=================================================== -->
-
-      <section id="faq" class="faq-section section">
-        <div class="faq-container">
-          <div class="faq-heading section-reveal">
-            <div class="section-eyebrow">
-              <span></span>
-
-              <p data-i18n="faqEyebrow">ЧПП</p>
-            </div>
-
-            <h2 class="section-title">
-              <span data-i18n="faqTitleFirst"> Најчесто </span>
-
-              <em data-i18n="faqTitleAccent"> прашувате. </em>
-            </h2>
-          </div>
-
-          <div class="faq-list section-reveal">
-            <article class="faq-item">
-              <button class="faq-question">
-                <span data-i18n="faqOneQuestion">
-                  Што претставува дигитална покана?
-                </span>
-
-                <span class="faq-plus"> + </span>
-              </button>
-
-              <div class="faq-answer">
-                <p data-i18n="faqOneAnswer">
-                  Дигиталната покана е интерактивна веб-покана која се отвора
-                  преку уникатен линк и лесно се споделува со вашите гости.
-                </p>
-              </div>
-            </article>
-
-            <article class="faq-item">
-              <button class="faq-question">
-                <span data-i18n="faqTwoQuestion">
-                  Може ли поканата да се персонализира?
-                </span>
-
-                <span class="faq-plus"> + </span>
-              </button>
-
-              <div class="faq-answer">
-                <p data-i18n="faqTwoAnswer">
-                  Да. Текстовите, имињата, датумот, фотографиите, боите и
-                  избрани елементи можат да бидат прилагодени.
-                </p>
-              </div>
-            </article>
-
-            <article class="faq-item">
-              <button class="faq-question">
-                <span data-i18n="faqThreeQuestion">
-                  Како ја испраќам поканата?
-                </span>
-
-                <span class="faq-plus"> + </span>
-              </button>
-
-              <div class="faq-answer">
-                <p data-i18n="faqThreeAnswer">
-                  Ќе добиете уникатен линк кој можете да го испратите преку
-                  Messenger, Instagram, Viber, WhatsApp или друг начин.
-                </p>
-              </div>
-            </article>
-
-            <article class="faq-item">
-              <button class="faq-question">
-                <span data-i18n="faqFourQuestion">
-                  Може ли поканата да биде на повеќе јазици?
-                </span>
-
-                <span class="faq-plus"> + </span>
-              </button>
-
-              <div class="faq-answer">
-                <p data-i18n="faqFourAnswer">
-                  Да. Во зависност од пакетот, поканата може да има избор на
-                  јазик.
-                </p>
-              </div>
-            </article>
-
-            <article class="faq-item">
-              <button class="faq-question">
-                <span data-i18n="faqFiveQuestion">
-                  Како функционира RSVP?
-                </span>
-
-                <span class="faq-plus"> + </span>
-              </button>
-
-              <div class="faq-answer">
-                <p data-i18n="faqFiveAnswer">
-                  Гостите преку самата покана ќе можат да потврдат дали ќе
-                  присуствуваат, а одговорите ќе бидат организирани за полесно
-                  следење.
-                </p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ==================================================
-     09. CONTACT
-=================================================== -->
-
-      <section id="contact" class="contact-section section">
-        <div class="contact-container section-reveal">
-          <div class="contact-copy">
-            <div class="section-eyebrow">
-              <span></span>
-
-              <p data-i18n="contactEyebrow">Контакт</p>
-            </div>
-
-            <h2 class="contact-title">
-              <span data-i18n="contactTitleFirst"> Ајде да создадеме </span>
-
-              <em data-i18n="contactTitleAccent"> нешто посебно. </em>
-            </h2>
-
-            <p data-i18n="contactDescription">
-              Кажете ни малку повеќе за вашиот настан и идејата која ја имате.
-              Ќе ви помогнеме да го изберете вистинското eMPe искуство.
-            </p>
-          </div>
-
-          <div class="contact-actions">
-            <a
-              href="https://instagram.com/empe.digital"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="contact-link"
-            >
-              <span> Instagram </span>
-
-              <strong> @empe.digital </strong>
-
-              <span> → </span>
-            </a>
-
-            <a href="mailto:empe.studio@hotmail.com" class="contact-link">
-              <span> Email </span>
-
-              <strong data-i18n="contactEmail"> Испрати порака </strong>
-
-              <span> → </span>
-            </a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- ==================================================
-     FOOTER
-=================================================== -->
-
-    <footer class="footer">
-      <div class="footer-container">
-        <img
-          src="assets/logo/empe-logo.png"
-          alt="eMPe Studio logo"
-          class="footer-logo-img"
-        />
-
-        <p>
-          © <span id="currentYear"></span>
-          eMPe Studio.
-          <span data-i18n="rightsReserved"> Сите права се задржани. </span>
-        </p>
+      <a class="product-social" href="https://instagram.com/empe.digital" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+    </article>
+
+    <article class="product reveal delay">
+      <div class="product-no">02</div>
+      <div class="product-icon"><i class="fa-solid fa-qrcode"></i></div>
+      <div class="product-body">
+        <small data-i18n="products.soon">MORE COMING SOON</small>
+        <h3 data-i18n="products.smart.title">Smart Digital Products</h3>
+        <p data-i18n="products.smart.text">Нови идеи што ги поврзуваат физичкиот свет и дигиталното искуство — преку QR, персонални профили и паметни алатки.</p>
+        <div class="line-note"><span data-i18n="products.smart.note">Следниот производ е веќе во мислите.</span><i class="fa-solid fa-arrow-right"></i></div>
       </div>
-    </footer>
+    </article>
 
-    <!-- JAVASCRIPT -->
+    <article class="product soft reveal delay2">
+      <div class="product-no">03</div>
+      <div class="product-icon"><i class="fa-solid fa-plus"></i></div>
+      <div class="product-body">
+        <small>OPEN ENDED</small>
+        <h3 data-i18n="products.next.title">Something new</h3>
+        <p data-i18n="products.next.text">Кога ќе се појави добра идеја, eMPe ќе најде начин да ја претвори во дигитален производ.</p>
+      </div>
+    </article>
+  </div>
+</section>
 
-    <script src="script.js"></script>
-  </body>
+<section class="manifesto">
+  <div class="circle"></div>
+  <div class="num light">03</div>
+  <div class="manifesto-inner reveal">
+    <div class="eyebrow light"><span></span><b data-i18n="manifesto.eyebrow">THE eMPe APPROACH</b></div>
+    <h2>Good ideas deserve<br><em>good digital form.</em></h2>
+    <p data-i18n="manifesto.text">Не бркаме трендови само заради изглед. Сакаме секој детал да има причина — од првиот клик до последното искуство.</p>
+    <div class="principles">
+      <div><b>01</b><strong data-i18n="p.idea">Идеја</strong><small data-i18n="p.idea.s">сè започнува со добра мисла</small></div>
+      <div><b>02</b><strong data-i18n="p.design">Дизајн</strong><small data-i18n="p.design.s">едноставно, препознатливо, твое</small></div>
+      <div><b>03</b><strong data-i18n="p.exp">Искуство</strong><small data-i18n="p.exp.s">лесно за користење, убаво за паметење</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="section process">
+  <div class="num">04</div>
+  <div class="two-col">
+    <div class="reveal">
+      <div class="eyebrow dark"><span></span><b data-i18n="process.eyebrow">HOW IT WORKS</b></div>
+      <h2 data-i18n="process.title">Од идеја<br><em>до online.</em></h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><b>01</b><div><h3 data-i18n="s1.title">Кажи ни ја идејата</h3><p data-i18n="s1.text">Што сакаш да создадеме? Сподели ни ја замислата.</p></div></div>
+      <div class="step reveal delay"><b>02</b><div><h3 data-i18n="s2.title">Ние ја претвораме во форма</h3><p data-i18n="s2.text">Дизајн, структура и функционалност според потребата.</p></div></div>
+      <div class="step reveal delay2"><b>03</b><div><h3 data-i18n="s3.title">Го пуштаме во светот</h3><p data-i18n="s3.text">Готово, online и подготвено за вистински корисници.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="watermark">eMPe</div>
+  <div class="contact-inner reveal">
+    <div class="eyebrow light"><span></span><b data-i18n="contact.eyebrow">LET'S CREATE</b></div>
+    <h2 data-i18n="contact.title">Имаш идеја<br>во глава?</h2>
+    <p data-i18n="contact.text">Без разлика дали е мала мисла или цел производ, кажи ни што замислуваш.</p>
+    <div class="contact-actions">
+      <a class="btn light-btn" href="mailto:empe.studio@hotmail.com"><span data-i18n="contact.email">Пиши ни</span><i class="fa-regular fa-paper-plane"></i></a>
+      <a class="instagram-link" href="https://instagram.com/empe.digital" target="_blank" rel="noopener noreferrer" aria-label="eMPe Digital на Instagram">
+        <span class="instagram-icon"><i class="fa-brands fa-instagram"></i></span>
+        <span class="instagram-copy">
+          <strong>empe.digital</strong>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-brand"><img src="./assets/logo/empe-logo.png" alt="eMPe Digital" style="width:38px;height:38px;object-fit:cover;border-radius:50%;display:block;"><div><strong>eMPe Digital</strong><small data-i18n="footer">digital products & experiences</small></div></div>
+  <span class="copyright">© <span id="year"></span> eMPe Digital</span>
+  <a class="top" href="#top"><i class="fa-solid fa-arrow-up"></i></a>
+</footer>
+
+<script src="script.js"></script>
+</body>
 </html>
