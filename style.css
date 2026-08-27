@@ -1617,9 +1617,6 @@ button:focus-visible {
    ========================================= */
 
 .mobile-menu nav a::after {
-  content: "\f35d";
-  font-family: "Font Awesome 6 Free";
-  font-weight: 900;
 
   font-size: 13px;
   color: #b68a45;
@@ -1634,4 +1631,21 @@ button:focus-visible {
 .mobile-menu nav a:hover::after {
   transform: translate(3px, -3px);
   opacity: 1;
+}
+
+.mobile-menu nav a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mobile-menu nav a i {
+  font-size: 14px;
+  color: #b68a45;
+  transition: transform .25s ease, color .25s ease;
+}
+
+.mobile-menu nav a:hover i {
+  transform: translateX(4px);
+  color: #641326;
 }
