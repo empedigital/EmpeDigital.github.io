@@ -200,9 +200,31 @@
 
                 </div>
 
-                <div class="guest-count">
-                    <span id="visibleGuestCount">0</span>
-                    гости
+                <div class="section-actions">
+                    <div class="guest-count">
+                        <span id="visibleGuestCount">0</span>
+                        гости
+                    </div>
+
+                    <div class="export-actions" aria-label="Преземање на листа">
+                        <button
+                            id="downloadPdfBtn"
+                            class="export-button export-pdf"
+                            type="button"
+                        >
+                            <span class="export-icon">↓</span>
+                            <span>ПРЕЗЕМИ PDF</span>
+                        </button>
+
+                        <button
+                            id="downloadExcelBtn"
+                            class="export-button export-excel"
+                            type="button"
+                        >
+                            <span class="export-icon">↓</span>
+                            <span>ПРЕЗЕМИ EXCEL</span>
+                        </button>
+                    </div>
                 </div>
 
             </div>
@@ -340,6 +362,9 @@
 
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- Excel export -->
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 
 <script src="./config.js"></script>
 
