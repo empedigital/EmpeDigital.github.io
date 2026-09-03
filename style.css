@@ -2053,3 +2053,100 @@ button:focus-visible {
     display: none !important;
   }
 }
+
+
+/* =========================================================
+   eMPe PET — PRODUCT 02
+   ========================================================= */
+
+.pet-product {
+  background:
+    radial-gradient(circle at 88% 12%, rgba(182, 138, 69, 0.13), transparent 30%),
+    #fbf7f0;
+}
+
+.pet-product::after {
+  content: "eMPe PET";
+  position: absolute;
+  right: -18px;
+  bottom: 16px;
+  font: 400 56px/1 Georgia, serif;
+  letter-spacing: -0.04em;
+  color: rgba(91, 14, 30, 0.035);
+  pointer-events: none;
+}
+
+.pet-product .product-icon {
+  background: rgba(182, 138, 69, 0.06);
+}
+
+.pet-product .pet-features {
+  margin: 24px 0 26px;
+  gap: 10px;
+}
+
+.pet-product .pet-features li {
+  color: #665a53;
+  font-size: 10px;
+  letter-spacing: 0.055em;
+}
+
+.pet-product .pet-features li i {
+  width: 16px;
+  color: var(--gold);
+  font-size: 10px;
+  text-align: center;
+}
+
+.pet-cta {
+  min-height: 46px;
+  width: fit-content;
+  padding: 0 17px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  background: var(--burgundy);
+  color: var(--ivory);
+  font: 500 9px "Manrope", sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.pet-cta i {
+  color: var(--gold-light);
+  font-size: 10px;
+}
+
+.pet-cta:hover {
+  transform: translateY(-3px);
+  background: var(--burgundy-deep);
+}
+
+.pet-tagline {
+  margin-top: 22px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(91, 14, 30, 0.11);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #8b7969;
+  font: 500 8px "Manrope", sans-serif;
+  letter-spacing: 0.18em;
+}
+
+.pet-tagline i {
+  color: var(--gold);
+}
+
+@media (max-width: 600px) {
+  .pet-cta {
+    width: 100%;
+  }
+
+  .pet-product::after {
+    font-size: 43px;
+  }
+}
+

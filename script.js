@@ -32,11 +32,15 @@ const T = {
     "products.inv.a": "уникатен дизајн",
     "products.inv.b": "мобилно оптимизирано",
     "products.inv.c": "интерактивни можности",
-    "products.soon": "MORE COMING SOON",
-    "products.smart.title": "Smart Digital Products",
-    "products.smart.text":
-      "Нови идеи што ги поврзуваат физичкиот свет и дигиталното искуство — преку QR, персонални профили и паметни алатки.",
-    "products.smart.note": "Следниот производ е веќе во мислите.",
+    "products.pet.status": "AVAILABLE NOW · eMPe PET",
+    "products.pet.title": "Smart Pet ID",
+    "products.pet.text":
+      "Персонализиран QR код што води до дигитален профил на вашиот миленик — создаден за побрз контакт со сопственикот доколку миленикот се изгуби.",
+    "products.pet.a": "QR код за брзо скенирање",
+    "products.pet.b": "персонален профил на миленикот",
+    "products.pet.c": "брз контакт со сопственикот",
+    "products.pet.cta": "Погледни пример",
+    "products.pet.tagline": "SCAN · FIND · REUNITE",
     "products.next.title": "Something new",
     "products.next.text":
       "Кога ќе се појави добра идеја, eMPe ќе најде начин да ја претвори во дигитален производ.",
@@ -98,11 +102,15 @@ const T = {
     "products.inv.a": "unique design",
     "products.inv.b": "mobile optimized",
     "products.inv.c": "interactive features",
-    "products.soon": "MORE COMING SOON",
-    "products.smart.title": "Smart Digital Products",
-    "products.smart.text":
-      "New ideas connecting the physical and digital world through QR, personal profiles and smart tools.",
-    "products.smart.note": "The next product is already on our mind.",
+    "products.pet.status": "AVAILABLE NOW · eMPe PET",
+    "products.pet.title": "Smart Pet ID",
+    "products.pet.text":
+      "A personalized QR code that opens your pet’s digital profile — designed to help someone contact you quickly if your pet gets lost.",
+    "products.pet.a": "QR code for quick scanning",
+    "products.pet.b": "personal digital pet profile",
+    "products.pet.c": "quick contact with the owner",
+    "products.pet.cta": "View example",
+    "products.pet.tagline": "SCAN · FIND · REUNITE",
     "products.next.title": "Something new",
     "products.next.text":
       "When a good idea appears, eMPe will find a way to turn it into a digital product.",
