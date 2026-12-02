@@ -515,3 +515,8 @@ footer{
   .contact .cta-row{flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:12px;padding:0 20px;width:100%}
   .contact .cta-row .btn{width:100%;justify-content:center;white-space:normal;text-align:center}
 }
+
+/* Телефон: без лого во footer */
+@media (max-width:700px){
+  footer .brand{display:none}
+}
