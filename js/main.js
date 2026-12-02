@@ -38,9 +38,15 @@
     });
     store('empe-lang', lang);
   }
-  document.querySelectorAll('.lang button').forEach(function (b) {
-    b.addEventListener('click', function () { setLang(b.getAttribute('data-l')); });
-  });
+  /* Клик било каде на прекинувачот MK/EN го менува јазикот */
+  var langBox = document.querySelector('.lang');
+  if (langBox) {
+    langBox.style.cursor = 'pointer';
+    langBox.addEventListener('click', function (e) {
+      e.preventDefault();
+      setLang((root.getAttribute('lang') || 'mk') === 'mk' ? 'en' : 'mk');
+    });
+  }
 
   /* ---------- 2. Тема ---------- */
   function setTheme(t) {

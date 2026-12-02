@@ -115,7 +115,7 @@ section{position:relative}
 .contact .glow{position:absolute;left:50%;top:50%;width:900px;height:600px;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(123,97,255,.35),transparent)}
 .contact h2{position:relative;margin:22px 0 0;font-size:130px;font-weight:700;letter-spacing:-.045em;line-height:1}
 /* footer */
-footer{border-top:1px solid var(--line);padding:50px 0 0;overflow:hidden}
+footer{border-top:1px solid var(--line);padding:20px 0 0;overflow:hidden}
 .fwrap{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--mut)}
 .giant{font-weight:800;font-size:300px;letter-spacing:-.06em;line-height:.8;text-align:center;margin-top:40px;background:linear-gradient(180deg,var(--line),var(--bg) 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
 /* PHONE */
@@ -478,3 +478,34 @@ footer{padding-bottom:50px}
 .modal .chips{display:flex;flex-wrap:wrap;gap:8px 8px;align-items:center;position:static}
 .modal .chips .chip{position:static;display:inline-flex;align-items:center;white-space:nowrap;line-height:1.2;transform:none;animation:none;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;margin:0;padding:8px 14px;border-radius:999px;border:1px solid var(--line2);background:var(--soft);color:var(--txt);font-size:13px}
 .modal .chips .chip-l{flex-basis:100%;margin:0 0 2px}
+
+/* ===== Телефон: помалку празен простор под почетокот ===== */
+@media (max-width:700px){
+ .hero{padding-top:22px;padding-bottom:24px}
+ .quick{margin-top:22px}
+ .bands{height:130px;margin-top:0}
+ .band.a{top:22px}.band.b{top:30px}
+}
+
+/* ===== Телефон: текстот на средина на екранот, копчињата во еден ред ===== */
+@media (max-width:700px){
+ .hero{min-height:calc(100svh - var(--navh,76px) - 110px);display:flex;flex-direction:column;align-items:center;justify-content:center;padding-top:28px;padding-bottom:28px}
+ .hero .badge{align-self:center}
+ .cta-row{flex-wrap:nowrap;gap:10px;width:100%;justify-content:center;padding:0 4px}
+ .cta-row .btn{padding:15px 16px;font-size:13.5px;white-space:nowrap;flex:0 1 auto}
+}
+
+/* ===== Лого со DIGITAL одоздола ===== */
+.brand img.lockup{height:58px;width:auto}
+nav.top.scrolled .brand img.lockup{height:48px}
+footer .brand img.lockup{height:64px}
+@media (max-width:700px){.brand img.lockup{height:50px}nav.top.scrolled .brand img.lockup{height:44px}}
+.lang{position:relative}
+.lang button{position:relative;z-index:1;transition:color .3s}
+.lang:before{content:"";position:absolute;top:3px;bottom:3px;left:3px;width:calc(50% - 3px);border-radius:999px;background:var(--bw);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+html[lang="en"] .lang:before{transform:translateX(100%)}
+.lang button[aria-pressed=true]{background:transparent;color:var(--bwf)}
+
+footer{
+    padding-bottom: 20px
+}
