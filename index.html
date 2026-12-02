@@ -1,428 +1,137 @@
-<!doctype html>
-<html lang="mk">
-  <head>
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width,initial-scale=1,viewport-fit=cover"
-    />
-    <meta
-      name="description"
-      content="eMPe Digital — digital products and experiences."
-    />
-    <title>eMPe Digital</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Manrope:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./style.css" />
-    <!-- <script src="https://kit.fontawesome.com/bcf3dd9be0.js" crossorigin="anonymous"></script> -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-    />
-  </head>
-  <body>
-    <div class="grain"></div>
+<!DOCTYPE html>
+<html lang="mk" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eMP Digital — Дигитални покани, веб страни и Smart Pet ID</title>
+<meta name="description" content="Дигитални покани со RSVP и одбројување, модерни веб страни и Smart Pet ID профили за миленичиња. Дигитално. Лично. Твое.">
+<meta name="theme-color" content="#070707">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="eMP Digital — Дигитално. Лично. Твое.">
+<meta property="og:description" content="Дигитални покани, веб страни и Smart Pet ID профили.">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>
+/* Постави ја темата пред да се прикаже страната (без трепкање) */
+(function(){try{var t=localStorage.getItem('empe-mode')||'dark';document.documentElement.setAttribute('data-theme',t)}catch(e){}})();
+</script>
+<!-- ===== Google Analytics (G-3VFZ0GNZTX) ===== -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3VFZ0GNZTX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3VFZ0GNZTX');
+</script>
+</head>
+<body>
+<a class="skip" href="#products">Прескокни до содржината</a>
+<nav class="top">
+<a class="brand" href="#top" aria-label="eMP Digital — почеток"><img class="mono" src="assets/img/logo-monogram.png" alt="eMP"><span>DIGITAL</span></a>
+<div class="links"><a href="#products" data-t="t0">Производи</a><a href="#work" data-t="t1">Проекти</a><a href="#process" data-t="t2">Процес</a><a href="#contact" data-t="t3">Контакт</a></div>
+<div class="ctrl"><div class="lang" role="group" aria-label="Јазик"><button data-l="mk" aria-pressed="true">MK</button><button data-l="en" aria-pressed="false">EN</button></div><button class="theme" aria-label="Дневен / ноќен режим"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="pill" href="#contact" data-t="t4">Нарачај →</a>
+<button class="menu" id="menuBtn" aria-label="Мени" aria-expanded="false" aria-controls="mobileMenu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h10"/></svg></button></div>
+</nav>
+<div class="mmenu" id="mobileMenu" hidden>
+ <a href="#products" data-t="t0">Производи</a><a href="#work" data-t="t1">Проекти</a><a href="#process" data-t="t2">Процес</a><a href="#contact" data-t="t3">Контакт</a>
+ <a class="btn btn-l" href="#contact" data-t="t4">Нарачај →</a>
+</div>
 
-    <header id="header">
-      <a class="logo" href="#top">
-        <img
-          src="./assets/logo/empe-logo.png"
-          alt="eMPe Digital"
-          style="
-            width: 44px;
-            height: 44px;
-            object-fit: cover;
-            border-radius: 50%;
-            display: block;
-          "
-        />
-        <span>eMPe <b>Digital</b></span>
-      </a>
+<main id="top">
+<section class="hero">
+<div class="grid"></div><div class="glow"></div><img class="mono-bg mono" src="assets/img/logo-monogram.png" alt="" aria-hidden="true">
+<span class="badge"><i></i>DIGITAL PRODUCTS &amp; EXPERIENCES</span>
+<h1 data-t="t5">Дигитално.<br><span class="i">Лично.</span><br>Твое.</h1>
+<p class="sub" data-t="t6">Дигитални покани, модерни веб страни и паметни профили за миленичиња — убаво дизајнирани, лесни за користење и направени токму за тебе.</p>
+<div class="cta-row"><a class="btn btn-w" href="#products" data-t="t7">Откриј што создаваме →</a><a class="btn btn-o" href="https://instagram.com/empe.digital">@empe.digital</a></div>
+<nav class="quick" aria-label="Производи"><a href="#products" data-t="q1">Дигитални покани</a><span>·</span><a href="#products" data-t="q2">Веб страни</a><span>·</span><a href="#products" data-t="q3">Smart Pet ID</a></nav>
+</section>
 
-      <nav class="nav">
-        <a href="#about" data-i18n="nav.about">За нас</a>
-        <a href="#products" data-i18n="nav.products">Производи</a>
-        <a href="#process" data-i18n="nav.process">Како работиме</a>
-        <a href="#contact" data-i18n="nav.contact">Контакт</a>
-      </nav>
+<div class="bands" aria-hidden="true">
+ <div class="band b"><div class="track"><span data-t="t18">ДИГИТАЛНО</span><span>✦</span><span data-t="t19">ЛИЧНО</span><span>✦</span><span data-t="t20">ТВОЕ</span><span>✦</span><span data-t="t18">ДИГИТАЛНО</span><span>✦</span><span data-t="t19">ЛИЧНО</span><span>✦</span><span data-t="t20">ТВОЕ</span><span>✦</span><span data-t="t18">ДИГИТАЛНО</span></div><div class="track" aria-hidden="true"><span data-t="t18">ДИГИТАЛНО</span><span>✦</span><span data-t="t19">ЛИЧНО</span><span>✦</span><span data-t="t20">ТВОЕ</span><span>✦</span><span data-t="t18">ДИГИТАЛНО</span><span>✦</span><span data-t="t19">ЛИЧНО</span><span>✦</span><span data-t="t20">ТВОЕ</span><span>✦</span><span data-t="t18">ДИГИТАЛНО</span></div></div>
+ <div class="band a"><div class="track"><span data-t="t21">ПОКАНИ</span><span>✦</span><span data-t="t22">ВЕБ СТРАНИ</span><span>✦</span><span>SMART PET ID</span><span>✦</span><span>RSVP</span><span>✦</span><span data-t="t21">ПОКАНИ</span><span>✦</span><span data-t="t22">ВЕБ СТРАНИ</span><span>✦</span><span>SMART PET ID</span></div><div class="track" aria-hidden="true"><span data-t="t21">ПОКАНИ</span><span>✦</span><span data-t="t22">ВЕБ СТРАНИ</span><span>✦</span><span>SMART PET ID</span><span>✦</span><span>RSVP</span><span>✦</span><span data-t="t21">ПОКАНИ</span><span>✦</span><span data-t="t22">ВЕБ СТРАНИ</span><span>✦</span><span>SMART PET ID</span></div></div>
+</div>
 
-      <div class="header-right">
-        <button id="lang" class="lang" type="button">
-          <span data-l="mk" class="active">MK</span><i></i
-          ><span data-l="en">EN</span>
-        </button>
-        <button
-          id="menuBtn"
-          class="menu-btn"
-          type="button"
-          aria-expanded="false"
-          aria-label="Отвори мени"
-        >
-          <span></span><span></span>
-        </button>
-      </div>
-    </header>
 
-    <div id="mobileMenu" class="mobile-menu">
-      <nav>
-        <a href="#about">
-          <span data-mk="За нас" data-en="About">За нас</span>
-          <i class="fa-solid fa-arrow-right"></i>
-        </a>
+<section class="sec" id="products" style="padding-top:0"><div class="wrap">
+<div class="phead"><div><span class="eyebrow" data-t="t25">01 — ШТО СОЗДАВАМЕ</span><h2 class="h2" data-reveal data-t="t26">Една идеја денес.<br><span class="i">Многу можности</span> утре.</h2></div><p class="lead" data-reveal data-t="t24">Не правиме само веб-страници. <span class="i lil">Создаваме дигитални искуства</span> <span class="dim">— за твојот настан, твојот бизнис и твоето милениче.</span></p></div>
+<div class="vx">
+<article class="tile t0" data-reveal><div class="vis0"><div class="stage" aria-hidden="true">
+ <div class="icard"><span class="sm" data-t="i1">ВЕ ПОКАНУВАМЕ</span><b data-t="x1">Ана <i>&amp;</i> Марко</b><span class="dl"></span><span class="dt">14 · 06 · 2027</span><span class="pl" data-t="x2">Скопје</span>
+  <div class="mcd"><div><b data-cd="d">24</b><span data-t="i2">дена</span></div><div><b data-cd="h">08</b><span data-t="i3">часа</span></div><div><b data-cd="m">41</b><span data-t="i4">мин</span></div></div>
+  <span class="rs" data-t="i5">Потврди доаѓање</span></div>
+ <div class="chip c1"><span class="av">Е</span><div><b data-t="x3">Елена потврди</b><span data-t="x4">Доаѓа · 2 гости</span></div><span class="ok"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span></div>
+ <div class="chip c2"><span class="num">86</span><div><b data-t="x5">гости потврдија</b><span data-t="x6">од 120 поканети</span></div></div>
+ <div class="chip c3"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="13" width="34" height="24" rx="3"/><path d="M7.5 14.5 24 27l16.5-12.5"/><path d="M24 33.5c-2.6-1.9-4.2-3.4-4.2-5.1a2.2 2.2 0 0 1 4.2-.9 2.2 2.2 0 0 1 4.2.9c0 1.7-1.6 3.2-4.2 5.1z" fill="currentColor" stroke="none" opacity=".9"/></svg><span data-t="x7">Испратено на Viber</span></div>
+</div></div><div class="tx"><h3 data-t="t31">Дигитални покани</h3><p data-t="t32">За свадби, родендени и прослави — со RSVP потврда и одбројување до денот.</p><ul class="cl"><li><span class="ck"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><span data-t="g1i0">RSVP потврда со еден клик</span></li><li><span class="ck"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><span data-t="g1i1">Одбројување до денот</span></li><li><span class="ck"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><span data-t="g1i2">Се праќа преку Viber, WhatsApp, Instagram</span></li></ul><button class="gft" data-open="m1"><span data-t="c1">Дознај повеќе</span><span class="arr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span></button></div></article>
+<article class="tile t1" data-reveal><div class="frag" aria-hidden="true"><div class="brw"><div class="bar"><i></i><i></i><i></i><span>nova.mk</span></div><div class="bl"><b></b><b style="width:60%"></b><span class="btnf" data-t="x8">Закажи</span></div></div></div><div class="tx"><h3 data-t="t36">Веб страни</h3><p data-t="t37">Модерни страни за мали бизниси, настани и лични проекти — совршени на секој екран.</p><ul class="cl"><li><span class="ck"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><span data-t="g2i0">Совршено на телефон, таблет и лаптоп</span></li><li><span class="ck"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><span data-t="g2i1">Модерен дизајн по мерка на твојот бизнис</span></li><li><span class="ck"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><span data-t="g2i2">Помош при домен и објава</span></li></ul><button class="gft" data-open="m2"><span data-t="c1">Дознај повеќе</span><span class="arr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span></button></div></article>
+<article class="tile t2" data-reveal><div class="frag" aria-hidden="true"><div class="tag"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="15" cy="20" rx="3.6" ry="4.6"/><ellipse cx="21.5" cy="12.5" rx="3.6" ry="4.8"/><ellipse cx="29.5" cy="12.5" rx="3.6" ry="4.8"/><ellipse cx="36" cy="20" rx="3.6" ry="4.6"/><path d="M25.5 23c-5.5 0-10.5 7.5-10.5 11.5 0 3.3 2.6 4.8 5.5 4l5-1.3 5 1.3c2.9.8 5.5-.7 5.5-4C36 30.5 31 23 25.5 23z"/></svg></div><div class="pill" data-t="x9">Најдено · Јави се</div></div><div class="tx"><h3>Smart Pet ID</h3><p data-t="t39">QR приврзок што води до профил на миленичето — ако се изгуби, еден скен го враќа дома.</p><ul class="cl"><li><span class="ck"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><span data-t="g3i0">QR приврзок за огрлицата</span></li><li><span class="ck"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><span data-t="g3i1">Профил со име, фото и контакт</span></li><li><span class="ck"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><span data-t="g3i2">Брз контакт ако се изгуби</span></li></ul><button class="gft" data-open="m3"><span data-t="c1">Дознај повеќе</span><span class="arr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span></button></div></article>
+</div></div></div></section>
 
-        <a href="#products">
-          <span data-mk="Производи" data-en="Products">Производи</span>
-          <i class="fa-solid fa-arrow-right"></i>
-        </a>
+<section class="sec" id="work" style="padding-top:0"><div class="wrap">
+<span class="eyebrow" data-t="t41">02 — ГОТОВИ ПРОЕКТИ</span><h2 class="h2" data-reveal data-t="t42">Нашите работи <span class="i lil">зборуваат.</span></h2>
+<div class="work">
+ <a class="shot" data-reveal href="https://fotocentarstip.mk"><div class="im"><div class="shot-ph"><img class="only-mk" src="assets/img/phone-foto-mk.jpg" alt="Фото Центар — мобилна верзија" loading="lazy"><img class="only-en" src="assets/img/phone-foto-en.jpg" alt="Foto Centar — mobile version" loading="lazy"></div></div><div class="cap"><div><b data-t="t43">Фото Центар — Штип</b><p data-t="k1">Фото и видео студио — веб страна на македонски и англиски.</p></div><span class="tagp" data-t="k0">ВЕБ СТРАНА</span></div><span class="shot-link" data-t="k2">Погледни ја страната →</span></a>
+ <div class="wcol">
+  <a class="pcard" data-reveal href="https://instagram.com/empe.digital"><div class="pc-ph" data-video><img src="assets/img/phone-pokana-nok.jpg" alt="Покана Luna &amp; Filip — ноќна" loading="lazy"><video muted loop playsinline preload="none" data-src="assets/video/pokana-1.mp4"></video></div><div class="pc-txt"><span class="tagp" data-t="k3">ДИГИТАЛНИ ПОКАНИ</span><h3 data-t="k4">Сите наши покани</h3><p data-t="k5">Секоја покана е уникатна — погледни ги сите на нашиот Instagram.</p><span class="pc-link" data-t="k6">Види ги на Instagram →</span></div></a>
+  <div class="soon" data-reveal><span class="tagp" data-t="k7">НАСКОРО</span><h3 data-t="k8">Нови веб страни</h3><p data-t="k9">Нови проекти доаѓаат наскоро. Твојот може да биде следниот.</p><a class="btn btn-o" href="#contact" data-t="k10">Започни проект →</a></div>
+ </div>
+</div></div></section>
 
-        <a href="#process">
-          <span data-mk="Како работи" data-en="How it works">Како работи</span>
-          <i class="fa-solid fa-arrow-right"></i>
-        </a>
 
-        <a href="#contact">
-          <span data-mk="Контакт" data-en="Contact">Контакт</span>
-          <i class="fa-solid fa-arrow-right"></i>
-        </a>
-      </nav>
-      <a
-        class="mobile-instagram"
-        href="https://instagram.com/empe.digital"
-        target="_blank"
-        rel="noopener"
-      >
-        @empe.digital <i class="fa-brands fa-instagram"></i>
-      </a>
-    </div>
+<section class="sec" id="process" style="padding-top:0"><div class="wrap">
+<span class="eyebrow" data-t="t56">03 — КАКО РАБОТИМЕ</span><h2 class="h2" data-reveal data-t="t57">Од идеја <span class="i lil">до online.</span></h2>
+<div class="steps">
+ <div class="st" data-reveal><span class="n">1</span><div><h3 data-t="t58">Кажи ни ја идејата</h3><p data-t="t59">Пиши ни на Instagram или е-пошта — покана, веб страна или Pet ID, кажи ни што ти треба.</p></div></div>
+ <div class="st" data-reveal><span class="n">2</span><div><h3 data-t="t60">Ја претвораме во форма</h3><p data-t="t61">Добиваш дизајн за преглед и ги внесуваме твоите измени.</p></div></div>
+ <div class="st" data-reveal><span class="n">3</span><div><h3 data-t="t62">Го пуштаме во светот</h3><p data-t="t63">Твојот проект оди online — спремен за гостите, клиентите или за секој што ќе го скенира.</p></div></div>
+</div></div></section>
 
-    <main id="top">
-      <section class="hero">
-        <div class="hero-lines"></div>
-        <div class="hero-copy reveal">
-          <div class="eyebrow">
-            <span></span
-            ><b data-i18n="hero.eyebrow">DIGITAL PRODUCTS & EXPERIENCES</b>
-          </div>
-          <h1>
-            <span data-i18n="hero.one">Дигитално.</span
-            ><em data-i18n="hero.two">Лично.</em
-            ><span data-i18n="hero.three">Твое.</span>
-          </h1>
-          <p data-i18n="hero.text">
-            Креираме уникатни дигитални производи кои изгледаат убаво,
-            функционираат едноставно и имаат вистинска намена.
-          </p>
-          <div class="hero-actions">
-            <a class="btn dark" href="#products"
-              ><span data-i18n="hero.cta">Откриј што создаваме</span
-              ><i class="fa-solid fa-arrow-down"></i
-            ></a>
-            <a
-              class="underlink"
-              href="https://instagram.com/empe.digital"
-              target="_blank"
-              rel="noopener"
-              ><span data-i18n="hero.ig">Следи нè на Instagram</span
-              ><i class="fa-brands fa-instagram"></i
-            ></a>
-          </div>
-        </div>
+<section class="contact" id="contact"><div class="glow"></div><img class="ring mono" src="assets/img/logo-monogram.png" alt="" aria-hidden="true">
+<div class="wrap" style="position:relative"><span class="eyebrow">LET'S CREATE</span><h2 data-t="t64">Имаш <span class="i lil">идеја</span>?</h2>
+<p class="sub" data-t="t65">Кажи ни што ти треба — ќе ти одговориме со предлог и цена.</p>
+<div class="cta-row"><a class="btn btn-l" href="https://instagram.com/empe.digital" data-t="t66">Пиши ни на Instagram →</a><a class="btn btn-o" href="mailto:empe.studio@hotmail.com">empe.studio@hotmail.com</a></div></div></section>
 
-        <div class="hero-art reveal delay">
-          <div class="art-back"></div>
-          <div class="art-main">
-            <div class="art-top"><span>eMPe</span><span>01 / ∞</span></div>
-            <div class="art-center">
-              <div class="art-icon"><i class="fa-solid fa-sparkles"></i></div>
-              <strong>digital</strong>
-              <small>made personal</small>
-            </div>
-            <div class="art-bottom">
-              <span>IDEA</span><span>EXPERIENCE</span>
-            </div>
-          </div>
-          <div class="tag tag-a">
-            <i class="fa-solid fa-wand-magic-sparkles"></i
-            ><span data-i18n="hero.unique">уникатно</span>
-          </div>
-          <div class="tag tag-b">
-            <i class="fa-solid fa-qrcode"></i
-            ><span data-i18n="hero.smart">паметно</span>
-          </div>
-        </div>
-        <div class="scroll">SCROLL <i class="fa-solid fa-arrow-down"></i></div>
-      </section>
-
-      <section id="about" class="section about">
-        <div class="num">01</div>
-        <div class="two-col">
-          <div class="reveal">
-            <div class="eyebrow dark">
-              <span></span><b data-i18n="about.eyebrow">THE IDEA</b>
-            </div>
-            <h2 data-i18n="about.title">
-              Не правиме само веб-страници. Создаваме дигитални искуства.
-            </h2>
-          </div>
-          <div class="copy reveal delay">
-            <p class="lead" data-i18n="about.lead">
-              eMPe Digital е простор за идеи кои сакаат да станат нешто повеќе.
-            </p>
-            <p data-i18n="about.text">
-              Почнуваме со дигитални покани, но визијата е поширока — практични
-              и креативни дигитални производи кои решаваат конкретен проблем или
-              прават некој момент посебен.
-            </p>
-            <div class="signature">
-              eMPe <small>made for the digital world</small>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="products" class="section products">
-        <div class="num">02</div>
-        <div class="center-head reveal">
-          <div class="eyebrow dark center">
-            <span></span><b data-i18n="products.eyebrow">WHAT WE CREATE</b
-            ><span></span>
-          </div>
-          <h2 data-i18n="products.title">
-            Една идеја денес.<br /><em>Многу можности утре.</em>
-          </h2>
-          <p data-i18n="products.subtitle">
-            Производите ќе се менуваат, но принципот останува ист: едноставно,
-            убаво и корисно.
-          </p>
-        </div>
-
-        <div class="product-grid">
-          <article class="product featured reveal">
-            <div class="product-no">01</div>
-            <div class="product-icon">
-              <i class="fa-regular fa-envelope"></i>
-            </div>
-            <div class="product-body">
-              <small data-i18n="products.now">AVAILABLE NOW</small>
-              <h3 data-i18n="products.inv.title">Digital Invitations</h3>
-              <p data-i18n="products.inv.text">
-                Персонализирани дигитални покани за свадби, родендени, прослави
-                и други посебни моменти.
-              </p>
-              <ul>
-                <li>
-                  <i class="fa-solid fa-check"></i
-                  ><span data-i18n="products.inv.a">уникатен дизајн</span>
-                </li>
-                <li>
-                  <i class="fa-solid fa-check"></i
-                  ><span data-i18n="products.inv.b">мобилно оптимизирано</span>
-                </li>
-                <li>
-                  <i class="fa-solid fa-check"></i
-                  ><span data-i18n="products.inv.c">интерактивни можности</span>
-                </li>
-              </ul>
-            </div>
-            <a
-              class="product-social"
-              href="https://instagram.com/empe.digital"
-              target="_blank"
-              rel="noopener"
-              ><i class="fa-brands fa-instagram"></i
-            ></a>
-          </article>
-
-          <article class="product pet-product reveal delay">
-            <div class="product-no">02</div>
-
-            <div class="product-icon">
-              <i class="fa-solid fa-paw"></i>
-            </div>
-
-            <div class="product-body">
-              <small data-i18n="products.pet.status">AVAILABLE NOW · eMPe PET</small>
-
-              <h3 data-i18n="products.pet.title">Smart Pet ID</h3>
-
-              <p data-i18n="products.pet.text">
-                Персонализиран QR код што води до дигитален профил на вашиот
-                миленик — создаден за побрз контакт со сопственикот доколку
-                миленикот се изгуби.
-              </p>
-
-              <ul class="pet-features">
-                <li>
-                  <i class="fa-solid fa-qrcode"></i>
-                  <span data-i18n="products.pet.a">QR код за брзо скенирање</span>
-                </li>
-                <li>
-                  <i class="fa-solid fa-address-card"></i>
-                  <span data-i18n="products.pet.b">персонален профил на миленикот</span>
-                </li>
-                <li>
-                  <i class="fa-solid fa-phone"></i>
-                  <span data-i18n="products.pet.c">брз контакт со сопственикот</span>
-                </li>
-              </ul>
-
-              <div class="pet-tagline">
-                <span data-i18n="products.pet.tagline">SCAN · FIND · REUNITE</span>
-                <i class="fa-solid fa-paw"></i>
-              </div>
-            </div>
-          </article>
-
-          <article class="product soft reveal delay2">
-            <div class="product-no">03</div>
-            <div class="product-icon"><i class="fa-solid fa-plus"></i></div>
-            <div class="product-body">
-              <small>OPEN ENDED</small>
-              <h3 data-i18n="products.next.title">Something new</h3>
-              <p data-i18n="products.next.text">
-                Кога ќе се појави добра идеја, eMPe ќе најде начин да ја
-                претвори во дигитален производ.
-              </p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="manifesto">
-        <div class="circle"></div>
-        <div class="num light">03</div>
-        <div class="manifesto-inner reveal">
-          <div class="eyebrow light">
-            <span></span><b data-i18n="manifesto.eyebrow">THE eMPe APPROACH</b>
-          </div>
-          <h2>Good ideas deserve<br /><em>good digital form.</em></h2>
-          <p data-i18n="manifesto.text">
-            Не бркаме трендови само заради изглед. Сакаме секој детал да има
-            причина — од првиот клик до последното искуство.
-          </p>
-          <div class="principles">
-            <div>
-              <b>01</b><strong data-i18n="p.idea">Идеја</strong
-              ><small data-i18n="p.idea.s">сè започнува со добра мисла</small>
-            </div>
-            <div>
-              <b>02</b><strong data-i18n="p.design">Дизајн</strong
-              ><small data-i18n="p.design.s"
-                >едноставно, препознатливо, твое</small
-              >
-            </div>
-            <div>
-              <b>03</b><strong data-i18n="p.exp">Искуство</strong
-              ><small data-i18n="p.exp.s"
-                >лесно за користење, убаво за паметење</small
-              >
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="process" class="section process">
-        <div class="num">04</div>
-        <div class="two-col">
-          <div class="reveal">
-            <div class="eyebrow dark">
-              <span></span><b data-i18n="process.eyebrow">HOW IT WORKS</b>
-            </div>
-            <h2 data-i18n="process.title">Од идеја<br /><em>до online.</em></h2>
-          </div>
-          <div class="steps">
-            <div class="step reveal">
-              <b>01</b>
-              <div>
-                <h3 data-i18n="s1.title">Кажи ни ја идејата</h3>
-                <p data-i18n="s1.text">
-                  Што сакаш да создадеме? Сподели ни ја замислата.
-                </p>
-              </div>
-            </div>
-            <div class="step reveal delay">
-              <b>02</b>
-              <div>
-                <h3 data-i18n="s2.title">Ние ја претвораме во форма</h3>
-                <p data-i18n="s2.text">
-                  Дизајн, структура и функционалност според потребата.
-                </p>
-              </div>
-            </div>
-            <div class="step reveal delay2">
-              <b>03</b>
-              <div>
-                <h3 data-i18n="s3.title">Го пуштаме во светот</h3>
-                <p data-i18n="s3.text">
-                  Готово, online и подготвено за вистински корисници.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="contact">
-        <div class="watermark">eMPe</div>
-        <div class="contact-inner reveal">
-          <div class="eyebrow light">
-            <span></span><b data-i18n="contact.eyebrow">LET'S CREATE</b>
-          </div>
-          <h2 data-i18n="contact.title">Имаш идеја<br />во глава?</h2>
-          <p data-i18n="contact.text">
-            Без разлика дали е мала мисла или цел производ, кажи ни што
-            замислуваш.
-          </p>
-          <div class="contact-actions">
-            <a class="btn light-btn" href="mailto:empe.studio@hotmail.com"
-              ><span data-i18n="contact.email">Пиши ни</span
-              ><i class="fa-regular fa-paper-plane"></i
-            ></a>
-            <a
-              class="instagram-link"
-              href="https://instagram.com/empe.digital"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="eMPe Digital на Instagram"
-            >
-              <span class="instagram-icon"
-                ><i class="fa-brands fa-instagram"></i
-              ></span>
-              <span class="instagram-copy">
-                <strong>empe.digital</strong>
-              </span>
-            </a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <div class="footer-brand">
-        <img
-          src="./assets/logo/empe-logo.png"
-          alt="eMPe Digital"
-          style="
-            width: 38px;
-            height: 38px;
-            object-fit: cover;
-            border-radius: 50%;
-            display: block;
-          "
-        />
-        <div>
-          <strong>eMPe Digital</strong
-          ><small data-i18n="footer">digital products & experiences</small>
-        </div>
-      </div>
-      <span class="copyright">© <span id="year"></span> eMPe Digital</span>
-      <a class="top" href="#top"><i class="fa-solid fa-arrow-up"></i></a>
-    </footer>
-
-    <script src="script.js"></script>
-  </body>
+</main>
+<footer><div class="wrap"><div class="fwrap"><a class="brand" href="#top" aria-label="eMPe Digital — почеток"><img class="mono" src="assets/img/logo-monogram.png" alt="eMP"><span>DIGITAL</span></a><span data-t="t67">© 2026 eMPe Digital · Сите права задржани</span><a href="#" data-t="t68">Назад горе ↑</a></div>
+</div></footer>
+<dialog class="modal" id="m1" aria-labelledby="m1h">
+ <div class="mhead"><div><span class="eyebrow">01</span><h2 id="m1h" data-t="g1">Дигитални покани</h2></div><button class="mclose" data-close aria-label="Затвори"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+ <div class="mbody">
+  <p class="mintro" data-t="m1d">Сè што им треба на твоите гости — на едно место, на нивниот телефон.</p>
+  <div class="chips"><span class="chip-l" data-t="mf">ЗА:</span><span class="chip" data-t="m1c0">Свадби</span><span class="chip" data-t="m1c1">Родендени</span><span class="chip" data-t="m1c2">Крштевки</span><span class="chip" data-t="m1c3">Веридби</span><span class="chip" data-t="m1c4">Други прослави</span></div>
+  <span class="mlabel" data-t="mi">ШТО Е ВКЛУЧЕНО</span>
+  <ul class="mlist"><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m1f0">RSVP потврда</b><span data-t="m1f0d">Гостите потврдуваат доаѓање и број на лица со еден клик.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m1f1">Одбројување</b><span data-t="m1f1d">Живо одбројување до денот на прославата.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m1f2">Локација и мапа</b><span data-t="m1f2d">Копче што ги води гостите директно до местото преку Google Maps.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m1f3">Програма на денот</b><span data-t="m1f3d">Време и место — сè прегледно на едно место.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m1f4">Галерија</b><span data-t="m1f4d">Вашите најубави фотографии во поканата.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m1f5">Музика</b><span data-t="m1f5d">Ваша песна во позадина додека гостите ја читаат поканата.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m1f6">Додај во календар</b><span data-t="m1f6d">Гостите го зачувуваат датумот со еден допир.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m1f7">Уникатен дизајн</b><span data-t="m1f7d">Бои, фонтови и стил по ваш вкус.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m1f8">Лична врска</b><span data-t="m1f8d">Се споделува преку Viber, WhatsApp и Instagram.</span></div></li></ul>
+ </div>
+ <div class="mfoot"><a class="btn btn-l" href="#contact" data-close data-t="mc">Нарачај сега →</a><a class="btn btn-o" href="https://instagram.com/empe.digital" data-t="mq">Прашај нè на Instagram</a></div>
+</dialog>
+<dialog class="modal" id="m2" aria-labelledby="m2h">
+ <div class="mhead"><div><span class="eyebrow">02</span><h2 id="m2h" data-t="g2">Веб страни</h2></div><button class="mclose" data-close aria-label="Затвори"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+ <div class="mbody">
+  <p class="mintro" data-t="m2d">Професионално онлајн присуство за твојот бизнис, настан или личен проект.</p>
+  <div class="chips"><span class="chip-l" data-t="mf">ЗА:</span><span class="chip" data-t="m2c0">Мали бизниси</span><span class="chip" data-t="m2c1">Салони и студија</span><span class="chip" data-t="m2c2">Ресторани</span><span class="chip" data-t="m2c3">Настани</span><span class="chip" data-t="m2c4">Лични проекти</span></div>
+  <span class="mlabel" data-t="mi">ШТО Е ВКЛУЧЕНО</span>
+  <ul class="mlist"><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m2f0">За секој екран</b><span data-t="m2f0d">Совршено на телефон, таблет и лаптоп.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m2f1">Дизајн по мерка</b><span data-t="m2f1d">Модерен изглед што одговара на твојот бренд.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m2f2">Домен и објава</b><span data-t="m2f2d">Помош при купување домен и пуштање online.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m2f3">Брз контакт</b><span data-t="m2f3d">Повик, Viber, е-пошта и Instagram со еден допир.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m2f4">Мапа и локација</b><span data-t="m2f4d">Клиентите лесно те наоѓаат.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m2f5">Галерија и услуги</b><span data-t="m2f5d">Прикажи ги работите и услугите што ги нудиш.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m2f6">Повеќе јазици</b><span data-t="m2f6d">Македонски, англиски или други јазици.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m2f7">Подготвено за Google</b><span data-t="m2f7d">Основно SEO за полесно да те најдат.</span></div></li></ul>
+ </div>
+ <div class="mfoot"><a class="btn btn-l" href="#contact" data-close data-t="mc">Нарачај сега →</a><a class="btn btn-o" href="https://instagram.com/empe.digital" data-t="mq">Прашај нè на Instagram</a></div>
+</dialog>
+<dialog class="modal" id="m3" aria-labelledby="m3h">
+ <div class="mhead"><div><span class="eyebrow">03</span><h2 id="m3h" data-t="g3">Smart Pet ID</h2></div><button class="mclose" data-close aria-label="Затвори"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+ <div class="mbody">
+  <p class="mintro" data-t="m3d">Паметен QR приврзок што го носи миленичето секаде — за секогаш да најде пат до дома.</p>
+  <div class="chips"><span class="chip-l" data-t="mf">ЗА:</span><span class="chip" data-t="m3c0">Кучиња</span><span class="chip" data-t="m3c1">Мачки</span><span class="chip" data-t="m3c2">Други миленичиња</span></div>
+  <span class="mlabel" data-t="mi">ШТО Е ВКЛУЧЕНО</span>
+  <ul class="mlist"><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m3f0">QR приврзок</b><span data-t="m3f0d">Приврзок за огрлицата со личен QR код.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m3f1">Профил на миленичето</b><span data-t="m3f1d">Име, фотографија и краток опис.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m3f2">Контакт со еден допир</b><span data-t="m3f2d">Кој ќе го најде, веднаш ти се јавува или пишува.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m3f3">Важни информации</b><span data-t="m3f3d">Алергии, лекови или посебни потреби.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m3f4">Ветеринар</b><span data-t="m3f4d">Контакт од ветеринарот, ако е потребно.</span></div></li><li><span class="mck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span><div><b data-t="m3f5">Без апликација</b><span data-t="m3f5d">Секој телефон со камера може да го скенира.</span></div></li></ul>
+ </div>
+ <div class="mfoot"><a class="btn btn-l" href="#contact" data-close data-t="mc">Нарачај сега →</a><a class="btn btn-o" href="https://instagram.com/empe.digital" data-t="mq">Прашај нè на Instagram</a></div>
+</dialog>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
 </html>
