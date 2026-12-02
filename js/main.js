@@ -13,10 +13,10 @@
 
   /* ---------- 1. Јазик ---------- */
   var META = {
-    mk: { title: 'eMP Digital — Дигитални покани, веб страни и Smart Pet ID',
+    mk: { title: 'eMPe Digital — Дигитални покани, веб страни и Smart Pet ID',
           desc: 'Дигитални покани со RSVP и одбројување, модерни веб страни и Smart Pet ID профили за миленичиња. Дигитално. Лично. Твое.',
           menu: 'Мени', theme: 'Дневен / ноќен режим', skip: 'Прескокни до содржината' },
-    en: { title: 'eMP Digital — Digital invitations, websites and Smart Pet ID',
+    en: { title: 'eMPe Digital — Digital invitations, websites and Smart Pet ID',
           desc: 'Digital invitations with RSVP and countdown, modern websites and Smart Pet ID profiles. Digital. Personal. Yours.',
           menu: 'Menu', theme: 'Light / dark mode', skip: 'Skip to content' }
   };
