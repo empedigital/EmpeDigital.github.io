@@ -509,3 +509,9 @@ html[lang="en"] .lang:before{transform:translateX(100%)}
 footer{
     padding-bottom: 20px
 }
+
+/* Телефон: копчињата во „Имаш идеја?“ едно под друго, со простор од страна */
+@media (max-width:700px){
+  .contact .cta-row{flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:12px;padding:0 20px;width:100%}
+  .contact .cta-row .btn{width:100%;justify-content:center;white-space:normal;text-align:center}
+}
